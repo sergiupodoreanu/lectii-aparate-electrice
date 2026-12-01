@@ -13,6 +13,7 @@ Autor: Prof. Sergiu Podoreanu.
 | Programe pentru dimensionarea și desenarea schemelor monofilare — Schrack Design, SIMARIS, Power Design, ABB DOC, xSpider, Sichr, Hagercad, XL Pro³ Calcul, ProfiCAD, QElectroTech, Caneco, pandapower; linkuri oficiale, test | [software-proiectare/](software-proiectare/) |
 | Acționarea ventilatoarelor cu convertizor de frecvență — recapitulare convertizor, legile ventilatorului, metode de reglare, alegere, exemple din zootehnie și industrie, instalare, verificări, parametrizare pe modele, test; 18 scheme SVG, 29 fotografii | [actionarea-ventilatoarelor/](actionarea-ventilatoarelor/) |
 | Circuite de curent alternativ — 4 lecții: c.a. sinusoidal, R/L/C în c.a., puterile și triunghiul puterilor, rețele trifazate; 15 scheme SVG, 22 fotografii, teste | [circuite-curent-alternativ/](circuite-curent-alternativ/) |
+| Instalații electrice simulate — 5 lecții (stea-triunghi, AAR, compensare, două pompe, ventilator cu convertizor) cu trimiteri la I7-2011, teme cu cinci situații de defect, scheme animate, instalații simulate cu lucrări de diagnosticare; 12 scheme SVG, test | [instalatii-simulate/](instalatii-simulate/) |
 
 Accesul la pagini este protejat cu o parolă comunicată la clasă (verificare în pagină, prin hash; nu este o protecție criptografică a conținutului). Paginile au `noindex` și `robots.txt` interzice indexarea.
 

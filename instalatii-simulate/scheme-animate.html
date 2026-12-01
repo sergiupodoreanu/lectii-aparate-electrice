@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scheme electrice animate</title>
+<meta name="robots" content="noindex, nofollow">
+<style id="gate-css">
+html.locked body > *:not(#gate){display:none !important}
+#gate{display:none;position:fixed;inset:0;z-index:9999;background:#F3F5F7;color:#18222D;font-family:"IBM Plex Sans",system-ui,"Segoe UI",Roboto,Arial,sans-serif;align-items:center;justify-content:center;padding:16px}
+html.locked #gate{display:flex}
+#gate form{background:#fff;border:1px solid #CCD5DE;padding:28px 24px;max-width:380px;width:100%}
+#gate h1{font-size:20px;margin:0 0 6px}
+#gate p{margin:0 0 16px;color:#4A5866;font-size:14px;line-height:1.5}
+#gate input{width:100%;font-size:16px;padding:10px 12px;border:1px solid #CCD5DE;border-radius:4px;margin-bottom:12px;box-sizing:border-box}
+#gate button{width:100%;font-size:16px;padding:10px;border:0;border-radius:4px;background:#1F5F8B;color:#fff;cursor:pointer}
+#gate .err{color:#A8541A;font-size:14px;min-height:20px;margin:8px 0 0}
+</style>
+<script id="gate-js">
+(function(){
+  var H='d218a6577e20964a3ab569a021110761bbcf9abef9d535466b7a10e687d23021', S='lectii-aparate-electrice', K='lectii-ae-acces';
+  document.documentElement.classList.add('locked');
+  function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
+  function unlock(){document.documentElement.classList.remove('locked')}
+  document.addEventListener('DOMContentLoaded',function(){
+    var g=document.createElement('div');g.id='gate';
+    g.innerHTML='<form><h1>Lecții — Aparate electrice</h1><p>Materiale pentru Școala de maiștri electricieni, Liceul Tehnologic „Grigore C. Moisil” Buzău. Introduceți parola primită la clasă.</p><input type="password" id="gate-pw" autocomplete="current-password" placeholder="Parola"><button type="submit">Intră</button><div class="err" id="gate-err"></div></form>';
+    document.body.appendChild(g);
+    try{ if(localStorage.getItem(K)===H){unlock();return;} }catch(e){}
+    if(!window.crypto||!crypto.subtle){document.getElementById('gate-err').textContent='Deschideți pagina prin https.';}
+    document.getElementById('gate-pw').focus();
+    g.querySelector('form').addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=document.getElementById('gate-pw').value.trim();
+      sha(S+v).then(function(d){
+        if(d===H){ try{localStorage.setItem(K,H)}catch(e){} unlock(); }
+        else { document.getElementById('gate-err').textContent='Parolă greșită.'; document.getElementById('gate-pw').select(); }
+      });
+    });
+  });
+})();
+</script>
+<style>
+:root{--f:#eef2f6;--c:#fff;--l:#d5dde6;--t:#16202b;--s:#5a6b7c;--v:#17a05a;--r:#d92b2b;--a:#1f78d1;--o:#c9720a;--mort:#9aa7b4}
+@media(prefers-color-scheme:dark){:root{--f:#10161d;--c:#1a232d;--l:#2b3947;--t:#e8eef4;--s:#93a4b5;--v:#35c27a;--r:#ff5a4f;--a:#4aa3ff;--o:#f0a23e;--mort:#55636f}}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:15px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
+header{padding:12px 14px;border-bottom:1px solid var(--l)}h1{font-size:19px;margin:0 0 6px}#st{font-size:17px;font-weight:700;color:var(--a)}
+.bara{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}select,input{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--l);background:var(--f);color:var(--t);max-width:100%}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;padding:12px;max-width:1500px;margin:auto}
+section,details{background:var(--c);border:1px solid var(--l);border-radius:10px;padding:12px;min-width:0}h2,summary{font-size:13px;margin:0 0 10px;color:var(--s);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+summary{cursor:pointer;margin:0}details[open] summary{margin-bottom:10px}.sch{grid-column:span 2}@media(max-width:700px){.sch{grid-column:span 1}}.w{grid-column:1/-1}
+svg.s{width:100%;height:auto;display:block;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.fir{fill:none;stroke:var(--mort);stroke-width:.55;stroke-linecap:round;stroke-linejoin:round}.fir.fix{stroke:var(--t);stroke-width:.45}
+.fir.tens{stroke:var(--r);stroke-width:.7}.fir.curent{stroke:var(--r);stroke-width:.95;stroke-dasharray:2.6 1.5;animation:curge .45s linear infinite}@keyframes curge{to{stroke-dashoffset:-4.1}}
+.fir.gros{stroke-width:1.5}.fir.gros.curent{stroke-width:1.8}.fir.teava{stroke-width:1.6;stroke:var(--mort)}.fir.teava.curent{stroke:var(--a);stroke-width:1.9}.fir.aer{stroke:var(--mort)}.fir.aer.curent{stroke:var(--a)}
+.fir.leg2,.leg{stroke:var(--s);stroke-width:.3;stroke-dasharray:1.3 1;fill:none}
+.lama{stroke:var(--t);stroke-width:.75;stroke-linecap:round;transition:all .12s}.lama.tens{stroke:var(--r)}.nod{fill:var(--mort)}.nod.tens{fill:var(--r)}
+.ap{fill:var(--c);stroke:var(--t);stroke-width:.5}.ap.gol{fill:none}.ap.cadru{stroke:var(--a);stroke-dasharray:1.6 1.1}.ap.cutie{fill:color-mix(in srgb,var(--a) 9%,var(--c))}.ap.bobina.activ{fill:var(--r)}.ap.pompa.activ{fill:color-mix(in srgb,var(--v) 35%,var(--c))}.ap.trad{fill:color-mix(in srgb,var(--o) 18%,var(--c));stroke:var(--o)}
+.ac{stroke:var(--a);stroke-width:.9;stroke-linecap:round}.tx{fill:var(--t)}.tx.b{font-weight:700}.tx.gri{fill:var(--s)}.tx.val{fill:var(--a)}.tx.rosu{fill:var(--r)}.tx.port{fill:var(--o)}.tx.verde{fill:var(--v)}.tx.alb{fill:var(--a)}
+.lamp{fill:var(--c);stroke:var(--t);stroke-width:.5}.lamp.activ{fill:#ffd23e}.lamp.rosu.activ{fill:var(--r)}.sag{fill:var(--mort)}.sag.tens{fill:var(--r)}
+.cond{stroke:var(--t);stroke-width:1;fill:none}.cond.activ{stroke:var(--r);stroke-width:1.3}.apa{fill:color-mix(in srgb,var(--a) 30%,var(--c))}.bazin{fill:none;stroke:var(--t);stroke-width:1.2;stroke-linejoin:round}
+.nivel{stroke-width:.4;stroke-dasharray:2 1.2}.nivel.verde{stroke:var(--v)}.nivel.alb{stroke:var(--a)}.nivel.port{stroke:var(--o)}.nivel.rosu{stroke:var(--r)}.pala{fill:var(--a);opacity:.75}.clapeta{stroke:var(--t);stroke-width:1.2;stroke-linecap:round}
+.contact.apasa{cursor:pointer}.contact.apasa:hover .lama{stroke:var(--a);stroke-width:1.1}
+.i{margin-bottom:9px}.i div:first-child{display:flex;justify-content:space-between;gap:8px}.i b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.b{height:7px;background:var(--l);border-radius:4px;overflow:hidden;margin-top:3px}.b i{display:block;height:100%;background:var(--a);width:0;transition:width .3s}
+.lp{display:flex;align-items:center;gap:9px;margin:6px 0}.lp span{width:16px;height:16px;border-radius:50%;background:var(--l);flex:none}.lp.on span{background:var(--v);box-shadow:0 0 9px var(--v)}.lp.ro.on span{background:var(--r);box-shadow:0 0 9px var(--r)}
+button{font:inherit;padding:9px 12px;margin:3px 3px 3px 0;border-radius:8px;border:1px solid var(--l);background:var(--f);color:var(--t);cursor:pointer}
+button.on{background:var(--v);border-color:var(--v);color:#fff}button.df.on{background:var(--r);border-color:var(--r)}
+.rg{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0}.pm{display:flex;align-items:center;gap:2px;flex:none}.pm input{width:74px;text-align:right}.pm button{margin:0;padding:6px 11px}
+canvas{width:100%;height:190px;display:block}.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin-top:6px}.lg i{display:inline-block;width:12px;height:3px;margin-right:5px;vertical-align:middle}
+#jr{font:13px/1.5 ui-monospace,Consolas,monospace;max-height:190px;overflow:auto;white-space:pre-wrap}.mic{font-size:13px;color:var(--s)}
+</style></head><body>
+<header><p style="margin:0 0 6px;font-size:13px"><a href="./" style="color:var(--a)">← înapoi la lecție</a></p><h1 id="nm"></h1><div id="st"></div>
+<div class="bara"><select id="sel" aria-label="Instalația"></select>
+<span>Timp:</span><button data-v="0">Pauză</button><button data-v="0.2">×0,2</button><button data-v="1" class="on">×1</button><button data-v="5">×5</button><button data-v="20">×20</button>
+<button id="reia">Repornește instalația</button><span class="mic" id="ceas"></span></div>
+<div class="mic" id="ind" style="margin-top:6px"></div></header>
+<main>
+<section class="sch"><h2 id="t1"></h2><svg class="s" id="sf"></svg></section>
+<section class="sch"><h2 id="t2"></h2><svg class="s" id="sc"></svg></section>
+<section><h2>Comenzi</h2><div id="co"></div><h2 style="margin-top:14px">Reglaje (parametri)</h2><div id="hr"></div></section>
+<section><h2>Mărimi</h2><div id="ir"></div></section>
+<section><h2>Semnalizări</h2><div id="di"></div><h2 style="margin-top:14px">Jurnal</h2><div id="jr"></div></section>
+<section><h2>Grafic</h2><canvas id="cv"></canvas><div class="lg" id="lg"></div></section>
+<details class="w"><summary>Defecte, pentru demonstrație</summary><div id="demo"></div><p class="mic">Alegeți un defect și urmăriți în scheme ce se schimbă. „Fără defect” readuce instalația la normal.</p></details>
+</main>
+<script>
+// =====================================================================
+//  model.js - cele cinci instalatii simulate, scenariile de defect si codurile de lucrare / de raspuns.
+//  Fara nicio legatura cu pagina: acelasi fisier este incarcat in pagina si rulat de proba (node proba.js).
+// =====================================================================
+"use strict";
+const R3 = Math.sqrt(3);
+function Ton() { this.t = 0; }
+Ton.prototype.run = function (x, durata, dt) { this.t = x ? this.t + dt : 0; return this.t >= durata; };
+function hazard(samanta) {                                   // generator de numere la intamplare, repetabil
+  let a = samanta >>> 0;
+  return function () { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+const lim = (x, a, b) => Math.max(a, Math.min(b, x));
+
+class Instalatie {
+  constructor(samanta) {
+    this.rnd = hazard(samanta === undefined ? (Date.now() & 0xffffff) : samanta);
+    this.v = {}; this.d = {}; this.jr = []; this.stare = ""; this.ceas = 0;
+    for (const a of this.ir) this.v[a.k] = 0;
+    for (const a of this.di) this.v[a.k] = 0;
+    for (const a of this.co) this.v[a.k] = a.init || 0;
+    for (const a of this.hr) this.v[a.k] = a.init;
+  }
+  intre(a, b) { return a + (b - a) * this.rnd(); }
+  jurnal(t) { const s = Math.floor(this.ceas), m = Math.floor(s / 60); this.jr.unshift((m < 10 ? "0" : "") + m + ":" + (s % 60 < 10 ? "0" : "") + (s % 60) + "  " + t); if (this.jr.length > 40) this.jr.pop(); }
+  buton(k) { if (this.v[k]) { this.v[k] = 0; return true; } return false; }
+  pune(k, x) {
+    const h = this.hr.find(a => a.k === k);
+    if (h) { this.v[k] = lim(Number(x), h.min, h.max); return true; }
+    if (this.co.find(a => a.k === k)) { this.v[k] = Number(x) ? 1 : 0; return true; }
+    return false;
+  }
+  mers(s) { const n = Math.round(s / this.pas_s); for (let i = 0; i < n; i++) { this.ceas += this.pas_s; this.pas(this.pas_s); } }
+}
+
+// ===================================================================== 1. stea - triunghi
+class Stea extends Instalatie {
+  get id() { return "stea"; }
+  get nume() { return "Pornirea stea-triunghi a unui motor de 15 kW"; }
+  get pas_s() { return 0.02; }
+  get ir() { return [{ k: "cur", et: "Curent absorbit", um: "A", max: 220, z: 1 }, { k: "tur", et: "Turație", um: "rot/min", max: 1500, z: 0 },
+    { k: "cup", et: "Cuplul motorului", um: "Nm", max: 300, z: 0 }, { k: "inc", et: "Încălzirea releului termic", um: "%", max: 150, z: 0 },
+    { k: "varf", et: "Vârful de curent la trecerea în triunghi", um: "A", max: 220, z: 0 }, { k: "tporn", et: "Durata pornirii", um: "s", max: 30, z: 1 }]; }
+  get di() { return [{ k: "kl", et: "KL contactor de linie" }, { k: "ky", et: "KY contactor de stea" }, { k: "kd", et: "KD contactor de triunghi" }, { k: "f1", et: "F1 releu termic declanșat", r: 1 }]; }
+  get co() { return [{ k: "pornire", et: "Pornire", tip: "b" }, { k: "oprire", et: "Oprire", tip: "b" }, { k: "rearmare", et: "Rearmare releu termic", tip: "b" },
+    { k: "invers", et: "Două faze inversate la alimentare (sens de rotație invers)", tip: "c" }]; }
+  get hr() { return [{ k: "tstea", et: "Timpul de mers în stea", um: "s", min: 0, max: 30, init: 8, p: 0.5 }]; }
+  get scen() { return [{ k: "greu", et: "Sarcină prea grea la pornire (utilaj încărcat)" }, { k: "faza", et: "Lipsa unei faze" },
+    { k: "kd", et: "Contactorul de triunghi KD nu anclanșează" }, { k: "timp", et: "Releul de timp defect: motorul rămâne în stea" }]; }
+  get grafic() { return ["cur", "tur"]; }
+  get coduri() { return ["Oprit", "Pornește în stea", "Pauză de comutare", "Merge în triunghi", "Declanșat de releul termic"]; }
+  get indicatie() { return "Porniți motorul de mai multe ori și urmăriți curentul, turația și contactoarele."; }
+  constructor(s) { super(s); this.st = 0; this.t = 0; this.w = 0; this.th = 0; this.tcom = 9; this.tp = 0; this.gata = true; this.sens = 1; this.pas(0); }
+  pas(dt) {
+    const v = this.v, d = this.d, IN = 29, MN = 98, WS = 157.08;
+    const cerut = v.invers ? -1 : 1;
+    if (cerut !== this.sens) {                                  // succesiunea fazelor se schimba numai cu motorul oprit
+      if (this.st === 0 && this.w < 1) { this.sens = cerut; this.jurnal(cerut < 0 ? "Două faze inversate: succesiunea L3-L2-L1, sens de rotație spre stânga" : "Succesiunea L1-L2-L3, sens de rotație spre dreapta"); }
+      else { v.invers = this.sens < 0 ? 1 : 0; this.jurnal("Fazele se inversează numai cu motorul oprit și deconectat"); }
+    }
+    if (this.buton("pornire") && this.st === 0) {
+      this.st = v.tstea > 0 ? 1 : 3; this.t = 0; this.tp = 0; this.gata = false; v.varf = 0; this.tcom = this.st === 3 ? 0 : 9;
+      this.jurnal(this.st === 3 ? "Pornire directă în triunghi" : "Pornire în stea");
+    }
+    if (this.buton("oprire") && this.st >= 1 && this.st <= 3) { this.st = 0; this.jurnal("Oprire"); }
+    if (this.buton("rearmare") && this.st === 4) {
+      if (this.th < 0.9) { this.st = 0; this.jurnal("Releu termic rearmat"); } else this.jurnal("Rearmare refuzată: releul este încă fierbinte");
+    }
+    const s = Math.max(0.0005, 1 - this.w / WS);
+    let m = 0, i = 0;
+    const alimentat = this.st === 1 || (this.st === 3 && !d.kd);
+    if (alimentat) {
+      m = 2 * 2.8 * MN / (s / 0.2 + 0.2 / s);
+      i = IN * Math.sqrt(0.35 * 0.35 + Math.pow(7 * 1.034 * s / Math.sqrt(s * s + 0.264 * 0.264), 2));
+      if (this.st === 1) { m /= 3; i /= 3; }
+      if (d.faza) { m *= 0.5; i *= 1.75; }
+    }
+    const x = this.w / (WS * 0.963);
+    let ms = MN * (d.greu ? 0.35 + 0.60 * x * x : 0.12 + 0.83 * x * x);
+    if (this.w <= 0 && m < ms) ms = m;
+    this.w = Math.max(0, this.w + (m - ms) / 1.2 * dt);
+    if (this.st === 1) { this.t += dt; if (this.t >= v.tstea && !d.timp) { this.st = 2; this.t = 0; } }
+    else if (this.st === 2) { this.t += dt; if (this.t >= 0.06) { this.st = 3; this.tcom = 0; this.jurnal("Comandă de trecere în triunghi la " + Math.round(this.w * 9.549) + " rot/min"); } }
+    else if (this.st === 3) { this.tcom += dt; if (this.tcom < 1) v.varf = Math.max(v.varf, i); }
+    if (this.st >= 1 && this.st <= 3 && !this.gata) {
+      this.tp += dt;
+      if (this.tp >= 60) { this.gata = true; this.jurnal("Pornire neîncheiată după 60 s"); }
+      else if (this.st === 3 && this.w * 9.549 > 1400) { this.gata = true; this.jurnal("Pornire încheiată în " + this.tp.toFixed(1) + " s, vârf la comutare " + Math.round(v.varf) + " A"); }
+    }
+    this.th += (Math.pow(i / IN, 2) - this.th) * dt / 400;
+    if (this.th > 1.3 && this.st >= 1 && this.st <= 3) { this.st = 4; this.jurnal("DECLANȘARE: releul termic"); }
+    v.cur = i; v.tur = this.w * 9.549; v.cup = m; v.inc = this.th / 1.3 * 100; v.tporn = this.tp;
+    v.kl = this.st >= 1 && this.st <= 3 ? 1 : 0; v.ky = this.st === 1 ? 1 : 0; v.kd = this.st === 3 && !d.kd ? 1 : 0; v.f1 = this.st === 4 ? 1 : 0;
+    this.cod = this.st; this.stare = this.coduri[this.st];
+  }
+}
+
+// ===================================================================== 2. AAR
+class Aar extends Instalatie {
+  get id() { return "aar"; }
+  get nume() { return "Anclanșarea automată a rezervei: rețea – grup electrogen de 20 kVA"; }
+  get pas_s() { return 0.1; }
+  get ir() { return [{ k: "ur", et: "Tensiunea rețelei", um: "V", max: 450, z: 0 }, { k: "ug", et: "Tensiunea grupului", um: "V", max: 450, z: 0 },
+    { k: "fg", et: "Frecvența grupului", um: "Hz", max: 55, z: 2 }, { k: "p", et: "Puterea consumatorilor", um: "kW", max: 20, z: 1 },
+    { k: "comb", et: "Combustibil", um: "%", max: 100, z: 0 }, { k: "ramas", et: "Timp rămas", um: "s", max: 60, z: 0 }, { k: "comut", et: "Număr de comutări", um: "", max: 20, z: 0 }]; }
+  get di() { return [{ k: "k1", et: "K1 rețea" }, { k: "k2", et: "K2 grup" }, { k: "gm", et: "Grupul merge" }, { k: "alim", et: "Consumatori alimentați" }, { k: "av", et: "Avarie", r: 1 }]; }
+  get co() { return [{ k: "auto", et: "Regim automat", tip: "c", init: 1 }, { k: "proba", et: "Proba grupului (2 minute, fără comutare)", tip: "b" }, { k: "sterge", et: "Șterge avaria", tip: "b" }]; }
+  get hr() { return [{ k: "umin", et: "Tensiunea minimă a rețelei", um: "V", min: 300, max: 390, init: 340, p: 5 },
+    { k: "trev", et: "Întârzierea la revenirea rețelei", um: "s", min: 5, max: 300, init: 30, p: 5 }, { k: "trac", et: "Răcirea grupului în gol", um: "s", min: 5, max: 300, init: 60, p: 5 }]; }
+  get scen() { return [{ k: "cade", et: "Căderea rețelei; instalația lucrează corect", pune: ["cade"], revine: 150 },
+    { k: "scazuta", et: "Tensiune scăzută în rețea, sub pragul reglat", pune: ["scazuta"], revine: 150 },
+    { k: "nuporn", et: "La căderea rețelei grupul nu pornește", pune: ["cade", "nuporn"], revine: 150 },
+    { k: "k2", et: "La căderea rețelei contactorul K2 nu anclanșează", pune: ["cade", "k2"], revine: 150 }]; }
+  get grafic() { return ["ur", "ug", "p"]; }
+  get coduri() { return ["Pe rețea", "Rețea lipsă: confirmare", "Pornește grupul", "Pe grup", "Rețea revenită: așteptare", "Răcirea grupului", "AVARIE: grupul nu a pornit"]; }
+  get indicatie() { return "Urmăriți tensiunile, contactoarele și starea. Notați în ce ordine se petrec lucrurile."; }
+  constructor(s) { super(s); this.st = 0; this.t = 0; this.ug = 0; this.fg = 0; this.pc = 9; this.tk = 9; this.tproba = 0; this.k1 = true; this.k2 = false; this.v.comb = 82; this.pas(0); }
+  trece(st) { this.st = st; this.t = 0; this.jurnal(this.coduri[st]); }
+  pas(dt) {
+    const v = this.v, d = this.d;
+    this.t += dt; this.tk += dt;
+    const ur = d.cade ? 0 : d.scazuta ? 320 : 400;
+    v.ur = ur ? Math.max(0, ur + this.intre(-2, 2)) : 0;
+    const buna = v.ur >= v.umin;
+    this.pc += (this.intre(4, 16) - this.pc) * dt / 40;
+    if (this.buton("sterge") && this.st === 6) this.trece(buna ? 0 : 1);
+    if (this.buton("proba") && this.st === 0) { this.tproba = 120; this.jurnal("Proba grupului"); }
+    this.tproba = Math.max(0, this.tproba - dt);
+    const cer = (this.st >= 2 && this.st <= 5) || this.tproba > 0;
+    const motor = cer && !d.nuporn && v.comb > 1;
+    this.fg += ((motor ? 50.8 : 0) - this.fg) * dt / (motor ? 1.6 : 3);
+    const sarcina = this.k2 ? this.pc : 0;
+    const fg = Math.max(0, this.fg - 1.6 * sarcina / 16);
+    this.ug = fg > 15 ? 400 * Math.min(1, fg / 48) : 0;
+    const gbun = this.ug > 380 && fg > 48.5;
+    if (motor) v.comb = Math.max(0, v.comb - (0.004 + 0.0012 * sarcina) * dt);
+    let ramas = 0;
+    if (v.auto) {
+      if (this.st === 0 && !buna) this.trece(1);
+      else if (this.st === 1) { ramas = 3 - this.t; if (buna) this.trece(0); else if (this.t >= 3) this.trece(2); }
+      else if (this.st === 2) { ramas = 15 - this.t; if (buna && !this.k2) this.trece(5); else if (gbun && this.t > 4) this.trece(3); else if (this.t >= 15) this.trece(6); }
+      else if (this.st === 3 && buna) this.trece(4);
+      else if (this.st === 4) { ramas = v.trev - this.t; if (!buna) this.trece(3); else if (this.t >= v.trev) this.trece(5); }
+      else if (this.st === 5) { ramas = v.trac - this.t; if (!buna) this.trece(2); else if (this.t >= v.trac) this.trece(0); }
+      let vrea1 = this.st === 0 || this.st === 5 || ((this.st === 1 || this.st === 2) && buna);
+      if (this.st === 6) vrea1 = buna;
+      const vrea2 = (this.st === 3 || this.st === 4) && (gbun || (this.k2 && this.ug > 340));   // odata inchis, K2 ramane cat tensiunea grupului este buna
+      if (this.k1 && !(vrea1 && v.ur > 0)) { this.k1 = false; this.tk = 0; }
+      if (this.k2 && !vrea2) { this.k2 = false; this.tk = 0; }
+      if (vrea2 && !d.k2 && !this.k1 && !this.k2 && this.tk >= 0.5) { this.k2 = true; v.comut++; }
+      if (vrea1 && v.ur > 0 && !this.k1 && !this.k2 && this.tk >= 0.5) this.k1 = true;
+    }
+    v.ug = this.ug; v.fg = fg;
+    const alim = (this.k1 && v.ur > 300) || (this.k2 && this.ug > 300);
+    v.p = alim ? this.pc : 0; v.ramas = Math.max(0, ramas);
+    v.k1 = this.k1 ? 1 : 0; v.k2 = this.k2 ? 1 : 0; v.gm = fg > 40 ? 1 : 0; v.alim = alim ? 1 : 0; v.av = this.st === 6 ? 1 : 0;
+    this.cod = this.st; this.stare = this.coduri[this.st] + (v.auto ? "" : " (regim manual: fără comutare)");
+  }
+}
+
+// ===================================================================== 3. cos fi
+class Cosfi extends Instalatie {
+  get id() { return "cosfi"; }
+  get nume() { return "Compensarea factorului de putere: baterie de 6 × 10 kvar"; }
+  get pas_s() { return 0.1; }
+  get ir() { return [{ k: "p", et: "Putere activă", um: "kW", max: 100, z: 1 }, { k: "q", et: "Putere reactivă luată din rețea", um: "kvar", max: 100, z: 1 },
+    { k: "s", et: "Putere aparentă", um: "kVA", max: 130, z: 1 }, { k: "cf", et: "Factor de putere", um: "", max: 1, z: 3 }, { k: "i", et: "Curent pe fază", um: "A", max: 200, z: 1 },
+    { k: "trepte", et: "Trepte comandate", um: "", max: 6, z: 0 }, { k: "qb", et: "Puterea reală a bateriei", um: "kvar", max: 60, z: 1 },
+    { k: "er", et: "Energie reactivă peste limita 0,9", um: "kvarh", max: 20, z: 2 }, { k: "inec", et: "Curentul fără compensare", um: "A", max: 200, z: 1 }]; }
+  get di() { return [1, 2, 3, 4, 5, 6].map(n => ({ k: "c" + n, et: "Treapta " + n + " comandată" })).concat([{ k: "util", et: "Utilaj mare pornit" }, { k: "cap", et: "Regim capacitiv", r: 1 }]); }
+  get co() { return [{ k: "auto", et: "Regulator automat", tip: "c", init: 1 }, { k: "plus", et: "Treaptă în plus (manual)", tip: "b" }, { k: "minus", et: "Treaptă în minus (manual)", tip: "b" }]; }
+  get hr() { return [{ k: "tinta", et: "Factor de putere dorit", um: "", min: 0.85, max: 1, init: 0.95, p: 0.01 }, { k: "intarz", et: "Întârzierea între trepte", um: "s", min: 2, max: 120, init: 10, p: 1 }]; }
+  get scen() { return [{ k: "ars", et: "Condensatorul treptei 3 este defect (treapta nu mai dă putere)" },
+    { k: "lipit", et: "Contactorul treptei 2 este lipit (treapta rămâne conectată)" }, { k: "blocat", et: "Regulatorul nu mai comandă treptele" },
+    { k: "pendul", et: "Regulatorul pendulează: conectează și deconectează trepte la câteva secunde (prag de comutare reglat prea mic)" }]; }
+  get grafic() { return ["cf", "q", "p"]; }
+  get coduri() { return []; }
+  get indicatie() { return "Un utilaj mare pornește și se oprește periodic. Comparați treptele comandate cu puterea reală a bateriei."; }
+  constructor(s) { super(s); this.on = [0, 0, 0, 0, 0, 0]; this.coada = [0, 1, 2, 3, 4, 5]; this.pb = 35; this.fi = 0.75; this.t = 0; this.pas(0); }
+  comuta(plus) {
+    if (plus && this.on.includes(0)) { const k = this.coada.find(j => !this.on[j]); this.on[k] = 1; this.coada.splice(this.coada.indexOf(k), 1); this.coada.push(k); this.jurnal("Conectează treapta " + (k + 1)); }
+    else if (!plus && this.on.includes(1)) { const k = this.coada.find(j => this.on[j]); this.on[k] = 0; this.jurnal("Deconectează treapta " + (k + 1)); }
+  }
+  pas(dt) {
+    const v = this.v, d = this.d, QT = 10;
+    this.pb += (this.intre(15, 55) - this.pb) * dt / 90;
+    this.fi += (this.intre(0.68, 0.82) - this.fi) * dt / 120;
+    const mare = (this.ceas % 180) >= 60 && (this.ceas % 180) < 130;
+    const p = this.pb + (mare ? 40 : 0);
+    const ql = this.pb * Math.tan(Math.acos(this.fi)) + (mare ? 40 * Math.tan(Math.acos(0.7)) : 0);
+    let qb = 0;
+    for (let k = 0; k < 6; k++) if ((this.on[k] || (k === 1 && d.lipit)) && !(k === 2 && d.ars)) qb += QT;
+    const q = ql - qb, s = Math.hypot(p, q);
+    this.t += dt;
+    const qd = p * Math.tan(Math.acos(v.tinta));
+    if (v.auto) {
+      const prag = d.pendul ? 0.15 : 0.66, asteapta = d.pendul ? Math.min(v.intarz, 4) : v.intarz;
+      if (this.t >= asteapta && !d.blocat) {
+        if (q - qd > prag * QT && this.on.includes(0)) { this.comuta(true); this.t = 0; }
+        else if (q - qd < -prag * QT && this.on.includes(1)) { this.comuta(false); this.t = 0; }
+      }
+    } else { if (this.buton("plus")) this.comuta(true); if (this.buton("minus")) this.comuta(false); }
+    v.plus = 0; v.minus = 0;
+    const limita = p * Math.tan(Math.acos(0.9));
+    if (q > limita) v.er += (q - limita) * dt / 3600;
+    v.p = p; v.q = q; v.s = s; v.cf = s ? p / s : 1; v.qb = qb; v.i = s * 1000 / (R3 * 400); v.inec = Math.hypot(p, ql) * 1000 / (R3 * 400);
+    v.trepte = this.on.reduce((a, b) => a + b, 0);
+    for (let k = 0; k < 6; k++) v["c" + (k + 1)] = this.on[k];
+    v.util = mare ? 1 : 0; v.cap = q < -1 ? 1 : 0;
+    this.cod = 0; this.stare = "cos φ = " + v.cf.toFixed(2) + (q < 0 ? " capacitiv" : " inductiv") + ", " + v.trepte + " trepte comandate";
+  }
+}
+
+// ===================================================================== 4. doua pompe
+class Pompe extends Instalatie {
+  get id() { return "pompe"; }
+  get nume() { return "Stație de pompare cu două pompe care alternează"; }
+  get pas_s() { return 0.1; }
+  get ir() { return [{ k: "niv", et: "Nivel indicat de traductor", um: "cm", max: 300, z: 0 }, { k: "qi", et: "Debit care intră", um: "l/s", max: 30, z: 1 },
+    { k: "qe", et: "Debit evacuat", um: "l/s", max: 30, z: 1 }, { k: "i1", et: "Curent pompa 1", um: "A", max: 15, z: 1 }, { k: "i2", et: "Curent pompa 2", um: "A", max: 15, z: 1 },
+    { k: "h1", et: "Ore de mers pompa 1", um: "h", max: 5, z: 2 }, { k: "h2", et: "Ore de mers pompa 2", um: "h", max: 5, z: 2 },
+    { k: "n1", et: "Porniri pompa 1", um: "", max: 30, z: 0 }, { k: "n2", et: "Porniri pompa 2", um: "", max: 30, z: 0 }]; }
+  get di() { return [{ k: "m1", et: "Pompa 1 merge" }, { k: "m2", et: "Pompa 2 merge" }, { k: "inalt", et: "Plutitor de nivel înalt (270 cm)", r: 1 }, { k: "av", et: "Avarie pompă", r: 1 }]; }
+  get co() { return [{ k: "auto", et: "Regim automat", tip: "c", init: 1 }, { k: "man1", et: "Pompa 1 în manual", tip: "c" }, { k: "man2", et: "Pompa 2 în manual", tip: "c" }, { k: "sterge", et: "Șterge avariile", tip: "b" }]; }
+  get hr() { return [{ k: "npor", et: "Nivel de pornire", um: "cm", min: 80, max: 250, init: 160, p: 5 }, { k: "nopr", et: "Nivel de oprire", um: "cm", min: 20, max: 150, init: 60, p: 5 },
+    { k: "ndoi", et: "Nivel pentru a doua pompă", um: "cm", min: 100, max: 280, init: 220, p: 5 }]; }
+  get scen() { return [{ k: "d1", et: "Pompa 1 blocată (curent mare, declanșează)" }, { k: "d2", et: "Pompa 2 blocată (curent mare, declanșează)" },
+    { k: "uzat", et: "Pompa 1 merge, dar aproape nu refulează (rotor uzat sau clapetă blocată)" },
+    { k: "nivel", et: "Traductorul de nivel este blocat (arată mereu aceeași valoare)" }, { k: "ploaie", et: "Debitul care intră depășește capacitatea pompelor" }]; }
+  get grafic() { return ["niv", "qi", "qe"]; }
+  get coduri() { return ["Fără alarmă", "Nivel înalt", "Pompa 1 defectă", "Pompa 2 defectă", "Ambele pompe defecte"]; }
+  get indicatie() { return "Urmăriți câteva cicluri de umplere și golire: care pompă pornește, ce curent are, cât evacuează."; }
+  constructor(s) { super(s); this.h = 1.0; this.qi = 6; this.cer = 0; this.urm = 0; this.m = [false, false]; this.av = [false, false]; this.tb = [new Ton(), new Ton()]; this.inghetat = null; this.pas(0); }
+  pas(dt) {
+    const v = this.v, d = this.d;
+    this.qi += ((d.ploaie ? this.intre(22, 28) : this.intre(3, 9)) - this.qi) * dt / 30;
+    if (this.buton("sterge")) { this.av = [false, false]; this.jurnal("Avarii șterse"); }
+    if (d.nivel) { if (this.inghetat === null) this.inghetat = this.h * 100; } else this.inghetat = null;
+    const cm = this.inghetat === null ? this.h * 100 : this.inghetat;
+    let vrea = [false, false];
+    if (v.auto) {
+      if (this.cer === 0 && cm >= v.npor) this.cer = 1;
+      if (this.cer >= 1 && cm >= v.ndoi) this.cer = 2;
+      if (cm <= v.nopr && this.cer) { this.cer = 0; this.urm = 1 - this.urm; }
+      const bune = [this.urm, 1 - this.urm].filter(k => !this.av[k]);
+      for (const k of bune.slice(0, this.cer)) vrea[k] = true;
+    } else { this.cer = 0; vrea = [!!v.man1 && !this.av[0], !!v.man2 && !this.av[1]]; }
+    let qe = 0;
+    for (let k = 0; k < 2; k++) {
+      const n = k + 1;
+      if (vrea[k] && !this.m[k]) { v["n" + n]++; this.jurnal("Pornește pompa " + n); }
+      this.m[k] = vrea[k];
+      const blocata = !!d["d" + n], uzata = k === 0 && !!d.uzat;
+      let i = 0;
+      if (this.m[k]) {
+        i = blocata ? 13.5 : uzata ? 4.3 + this.intre(-0.1, 0.1) : 7.2 + this.intre(-0.1, 0.1);
+        if (!blocata && this.h > 0.05) qe += uzata ? 1.5 : 10;
+        v["h" + n] += dt / 3600;
+      }
+      if (this.tb[k].run(this.m[k] && i > 11, 4, dt)) { this.av[k] = true; this.m[k] = false; this.jurnal("AVARIE: pompa " + n + ", curent prea mare"); }
+      v["i" + n] = i; v["m" + n] = this.m[k] ? 1 : 0;
+    }
+    this.h = lim(this.h + (this.qi - qe) / 1000 / 2.0 * dt, 0, 3);
+    const inalt = this.h >= 2.7;
+    v.niv = cm; v.qi = this.qi; v.qe = qe; v.inalt = inalt ? 1 : 0; v.av = this.av[0] || this.av[1] ? 1 : 0;
+    this.cod = this.av[0] && this.av[1] ? 4 : this.av[0] ? 2 : this.av[1] ? 3 : inalt ? 1 : 0;
+    this.stare = this.coduri[this.cod] + (v.auto ? ", automat" : ", manual");
+  }
+}
+
+// ===================================================================== 5. ventilator cu convertizor
+class Ventilator extends Instalatie {
+  get id() { return "ventilator"; }
+  get nume() { return "Ventilator de 7,5 kW cu convertizor de frecvență: reglarea presiunii"; }
+  get pas_s() { return 0.1; }
+  get ir() { return [{ k: "pr", et: "Presiune măsurată în tubulatură", um: "Pa", max: 1000, z: 0 }, { k: "f", et: "Frecvență", um: "Hz", max: 50, z: 1 },
+    { k: "n", et: "Turație", um: "rot/min", max: 1500, z: 0 }, { k: "i", et: "Curentul motorului", um: "A", max: 16, z: 1 }, { k: "p", et: "Putere absorbită", um: "kW", max: 8, z: 2 },
+    { k: "q", et: "Debit de aer", um: "m³/h", max: 10000, z: 0 }, { k: "e", et: "Energie consumată", um: "kWh", max: 5, z: 2 }, { k: "ec", et: "Energie economisită față de 50 Hz", um: "kWh", max: 5, z: 2 }]; }
+  get di() { return [{ k: "merge", et: "Ventilatorul merge" }, { k: "al", et: "Alarmă", r: 1 }]; }
+  get co() { return [{ k: "pornit", et: "Ventilator pornit", tip: "c", init: 1 }, { k: "auto", et: "Reglare automată a presiunii", tip: "c", init: 1 }, { k: "sterge", et: "Șterge alarma", tip: "b" }]; }
+  get hr() { return [{ k: "pp", et: "Presiunea prescrisă", um: "Pa", min: 100, max: 600, init: 300, p: 10 }, { k: "fm", et: "Frecvența în regim manual", um: "Hz", min: 15, max: 50, init: 40, p: 1 },
+    { k: "cl", et: "Deschiderea clapetelor consumatorilor", um: "%", min: 20, max: 100, init: 60, p: 5 }]; }
+  get scen() { return [{ k: "filtru", et: "Filtru colmatat" }, { k: "curea", et: "Curea ruptă" }, { k: "trad", et: "Traductorul de presiune este defect (arată zero)" },
+    { k: "limita", et: "Frecvența maximă a convertizorului este reglată greșit, la 35 Hz" }]; }
+  get grafic() { return ["pr", "f", "p"]; }
+  get coduri() { return ["Fără alarmă", "Presiunea nu se realizează", "Curea ruptă: motorul merge în gol"]; }
+  get indicatie() { return "Schimbați deschiderea clapetelor și presiunea prescrisă și urmăriți frecvența, curentul și debitul."; }
+  constructor(s) { super(s); this.f = 0; this.integ = 25; this.pr = 0; this.cod = 0; this.t1 = new Ton(); this.t2 = new Ton(); this.pas(0); }
+  pas(dt) {
+    const v = this.v, d = this.d;
+    if (this.buton("sterge") && this.cod) { this.cod = 0; this.jurnal("Alarmă ștearsă"); }
+    const cl = v.cl / 100, fmax = d.limita ? 35 : 50;
+    const merge = !!v.pornit && this.cod !== 2;
+    const masurat = d.trad ? 0 : this.pr;
+    let tinta = 0;
+    if (merge && v.auto) { const er = v.pp - masurat; this.integ = lim(this.integ + 0.012 * er * dt, 15, fmax); tinta = lim(this.integ + 0.02 * er, 15, fmax); }
+    else if (merge) { tinta = Math.min(v.fm, fmax); this.integ = this.f; }
+    const pasf = 5 * dt;
+    this.f += lim(tinta - this.f, -pasf, pasf);
+    const x = this.f / 50, rez = 1 + 1.5 * cl * cl;
+    const real = d.curea ? 0 : 1000 * x * x / rez * (d.filtru ? 0.6 : 1);
+    this.pr += (real - this.pr) * Math.min(1, dt / 1.5);
+    const q = d.curea ? 0 : 10000 * x * cl * Math.sqrt(2.5 / rez) * (d.filtru ? 0.75 : 1);
+    const pu = 7.5 * x * x * x * (0.5 + 0.5 * cl);
+    const p = pu * (d.curea ? 0.12 : 1) + (this.f > 1 ? 0.15 : 0);
+    const i = this.f < 1 ? 0 : Math.hypot(5.0, p * 1000 / (R3 * 400 * 0.95));
+    v.e += p * dt / 3600;
+    if (merge && !d.curea) v.ec += Math.max(0, 7.5 * (0.5 + 0.5 * cl) + 0.15 - p) * dt / 3600;
+    if (this.t1.run(merge && !!v.auto && this.f > 49.5 && masurat < 0.8 * v.pp, 20, dt) && !this.cod) { this.cod = 1; this.jurnal("ALARMĂ: presiunea nu se realizează"); }
+    if (this.t2.run(merge && this.f > 30 && p < 0.3 * pu, 8, dt) && this.cod !== 2) { this.cod = 2; this.jurnal("ALARMĂ: curea ruptă, ventilator oprit"); }
+    v.pr = masurat; v.f = this.f; v.n = this.f * 29.2; v.i = i; v.p = p; v.q = q;
+    v.merge = this.f > 1 ? 1 : 0; v.al = this.cod ? 1 : 0;
+    this.stare = (this.cod ? this.coduri[this.cod] : merge ? "Merge" : "Oprit") + (v.auto ? ", automat" : ", manual");
+  }
+}
+
+const LISTA = [Stea, Aar, Cosfi, Pompe, Ventilator];
+const CHEI = ["stea", "aar", "cosfi", "pompe", "ventilator"];
+
+// ===================================================================== scenariul de defect
+// nr = 0: fara defect; 1...: al catelea scenariu din lista instalatiei
+function pune_scenariu(inst, nr) {
+  if (!nr) return;
+  const sc = inst.scen[nr - 1];
+  for (const k of (sc.pune || [sc.k])) inst.d[k] = 1;
+  inst.revine_la = sc.revine ? inst.ceas + sc.revine : null;
+}
+function ridica_scenariu(inst) { inst.d = {}; inst.revine_la = null; }
+function tine_scenariu(inst) {                                // reteaua revine dupa un timp, defectul propriu-zis ramane
+  if (inst.revine_la && inst.ceas >= inst.revine_la) { delete inst.d.cade; delete inst.d.scazuta; inst.revine_la = null; }
+}
+
+// ===================================================================== codurile
+const ALFABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";             // 32 de semne, fara I, O, 0, 1
+const M24 = 0xFFFFFF;
+function amesteca(x) { return (Math.imul(x ^ 0x5A3C91, 0x9E3779) & M24) >>> 0; }
+function descurca(x) { return ((Math.imul(x, 0xB382C9) & M24) ^ 0x5A3C91) >>> 0; }   // 0xB382C9 = inversul lui 0x9E3779 modulo 2^24
+function suma6(x) { return ((x * 37 + (x >>> 6) * 11 + (x >>> 12) * 5 + 29) % 61) & 63; }
+function in_litere(n, lung) { let s = ""; n = BigInt(n); for (let i = 0; i < lung; i++) { s = ALFABET[Number(n & 31n)] + s; n >>= 5n; } return s; }
+function din_litere(s) { let n = 0n; for (const c of s) { const k = ALFABET.indexOf(c); if (k < 0) return null; n = (n << 5n) | BigInt(k); } return n; }
+function curata(s) { return String(s).toUpperCase().replace(/[^A-Z0-9]/g, "").replace(/O/g, "Q").replace(/[I1]/g, "L").replace(/0/g, "Q"); }
+
+// codul de lucrare: instalatia (3 biti), scenariul (3), intarzierea in pasi de 10 s (6), arata rezultatul (1), sare (5), suma (6)
+function cod_lucrare(o) {
+  const date = (o.inst & 7) | ((o.scen & 7) << 3) | ((o.intarziere & 63) << 6) | ((o.arata ? 1 : 0) << 12) | ((o.sare & 31) << 13);
+  return in_litere(amesteca(date | (suma6(date) << 18)), 5);
+}
+function citeste_lucrare(text) {
+  const s = curata(text);
+  if (s.length !== 5) return null;
+  const n = din_litere(s); if (n === null || n > 0xFFFFFFn) return null;
+  const x = descurca(Number(n)), date = x & 0x3FFFF;
+  if (suma6(date) !== (x >>> 18)) return null;
+  const o = { inst: date & 7, scen: (date >>> 3) & 7, intarziere: (date >>> 6) & 63, arata: !!((date >>> 12) & 1), sare: (date >>> 13) & 31, cod: s };
+  if (o.inst >= LISTA.length) return null;
+  o.tema = o.scen === 7;
+  if (!o.tema && o.scen > new LISTA[o.inst](1).scen.length) return null;
+  return o;
+}
+function amprenta(nume) {                                      // 10 biti din numele elevului, fara diacritice si spatii
+  const t = String(nume).normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  let h = 7; for (const c of t) h = (h * 31 + c.charCodeAt(0)) % 1021; return h;
+}
+// codul de raspuns: codul lucrarii (24 biti), raspunsul (3), timpul in pasi de 5 s (8; 255 = raspuns inainte de defect), amprenta numelui (10), suma (10)
+function cod_raspuns(lucrare, raspuns, timp_s, nume) {
+  const luc = Number(din_litere(curata(lucrare)));
+  const t = timp_s < 0 ? 255 : Math.min(254, Math.round(timp_s / 5));
+  const am = amprenta(nume);
+  const suma = (luc * 7 + raspuns * 131 + t * 17 + am * 3 + 411) % 1021;
+  const n = (((((BigInt(luc) << 3n) | BigInt(raspuns & 7)) << 8n | BigInt(t)) << 10n | BigInt(am)) << 10n) | BigInt(suma);
+  const s = in_litere(n ^ 0x5C3A96E1B47D2n, 11);
+  return s.slice(0, 4) + "-" + s.slice(4, 8) + "-" + s.slice(8);
+}
+function citeste_raspuns(text, nume) {
+  const s = curata(text);
+  if (s.length !== 11) return null;
+  let n = din_litere(s); if (n === null) return null;
+  n ^= 0x5C3A96E1B47D2n;
+  const suma = Number(n & 1023n), am = Number((n >> 10n) & 1023n), t = Number((n >> 20n) & 255n), raspuns = Number((n >> 28n) & 7n), luc = Number((n >> 31n) & 0xFFFFFFn);
+  if (n >> 55n) return null;
+  if ((luc * 7 + raspuns * 131 + t * 17 + am * 3 + 411) % 1021 !== suma) return null;
+  const l = citeste_lucrare(in_litere(luc, 5)); if (!l) return null;
+  return { lucrare: l, raspuns: raspuns, timp: t === 255 ? -1 : t * 5, corect: raspuns === l.scen, nume_bun: nume === undefined ? null : amprenta(nume) === am };
+}
+
+// ---- tema: toate defectele instalatiei, pe rand, in ordine diferita pentru fiecare elev (ordinea rezulta din cod si din nume)
+function runde_tema(inst, sare, am) {
+  const n = new LISTA[inst](1).scen.length, r = [];
+  for (let k = 1; k <= n; k++) r.push(k);
+  if (n < 5) r.push(0);                                        // o situatie fara defect, ca sa nu se poata raspunde prin eliminare
+  const rnd = hazard(sare * 4099 + am * 31 + inst * 977 + 5);
+  for (let k = r.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); const t = r[k]; r[k] = r[j]; r[j] = t; }
+  return { runde: r.slice(0, 5), intarzieri: r.slice(0, 5).map(() => 15 + 5 * Math.floor(rnd() * 6)) };
+}
+// codul de raspuns al temei: lucrarea (24 biti), 5 raspunsuri x 3 biti, durata in minute (6), amprenta numelui (10), suma (10) = 65 biti, 13 semne
+function cod_tema(lucrare, raspunsuri, minute, nume) {
+  const luc = Number(din_litere(curata(lucrare))), am = amprenta(nume), mi = Math.max(0, Math.min(63, Math.round(minute)));
+  let r = 0; for (let k = 0; k < 5; k++) r = (r << 3) | ((raspunsuri[k] === undefined ? 7 : raspunsuri[k]) & 7);
+  const suma = (luc * 7 + r * 13 + mi * 17 + am * 3 + 733) % 1021;
+  const n = ((((((BigInt(luc) << 15n) | BigInt(r)) << 6n) | BigInt(mi)) << 10n | BigInt(am)) << 10n) | BigInt(suma);
+  const s = in_litere(n ^ 0x1A6C3E95B27D4F3n, 13);
+  return s.slice(0, 4) + "-" + s.slice(4, 8) + "-" + s.slice(8);
+}
+function citeste_tema(text, nume) {
+  const s = curata(text);
+  if (s.length !== 13) return null;
+  let n = din_litere(s); if (n === null) return null;
+  n ^= 0x1A6C3E95B27D4F3n;
+  if (n >> 65n) return null;
+  const suma = Number(n & 1023n), am = Number((n >> 10n) & 1023n), mi = Number((n >> 20n) & 63n), r = Number((n >> 26n) & 0x7FFFn), luc = Number((n >> 41n) & 0xFFFFFFn);
+  if ((luc * 7 + r * 13 + mi * 17 + am * 3 + 733) % 1021 !== suma) return null;
+  const l = citeste_lucrare(in_litere(luc, 5)); if (!l || !l.tema) return null;
+  const t = runde_tema(l.inst, l.sare, am), rasp = [];
+  for (let k = 0; k < 5; k++) rasp.push((r >> (3 * (4 - k))) & 7);
+  const raspunsuri = rasp.slice(0, t.runde.length);
+  return { lucrare: l, runde: t.runde, raspunsuri, corecte: raspunsuri.filter((x, k) => x === t.runde[k]).length, total: t.runde.length, minute: mi,
+    nume_bun: nume === undefined ? null : amprenta(nume) === am };
+}
+
+const MODEL = { runde_tema, cod_tema, citeste_tema, LISTA, CHEI, Ton, pune_scenariu, ridica_scenariu, tine_scenariu, cod_lucrare, citeste_lucrare, cod_raspuns, citeste_raspuns, amprenta, curata };
+if (typeof module !== "undefined") module.exports = MODEL;
+
+</script>
+<script>
+// =====================================================================
+//  kit.js - desenarea schemelor animate: fire care se coloreaza dupa stare, contacte care se misca, bobine, motoare
+//  Starea unui fir: 0 = fara tensiune (gri), 1 = sub tensiune (rosu), 2 = parcurs de curent (rosu, cu liniute care curg)
+// =====================================================================
+"use strict";
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, a, p) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+const val = f => typeof f === "function" ? f() : f;
+class Kit {
+  constructor(svg, w, h, y0 = 0) { svg.innerHTML = ""; svg.setAttribute("viewBox", "0 " + y0 + " " + w + " " + h); this.g = svg; this.up = []; this.t0 = performance.now(); }
+  fir(pct, st = 0, cls = "") { const e = el("polyline", { points: pct.map(p => p.join(",")).join(" "), class: "fir" }, this.g); this.up.push(() => { const s = val(st); e.setAttribute("class", "fir " + cls + (s === 2 ? " curent" : s === 1 ? " tens" : "")); }); return e; }
+  nod(x, y, st = 0) { const e = el("circle", { cx: x, cy: y, r: 0.9, class: "nod" }, this.g); this.up.push(() => e.setAttribute("class", "nod" + (val(st) ? " tens" : ""))); }
+  txt(x, y, t, o = {}) { const e = el("text", { x, y, "font-size": o.m || 3, "text-anchor": o.anc || "start", class: "tx " + (o.cls || "") }, this.g); if (typeof t === "function") this.up.push(() => { e.textContent = t(); }); else e.textContent = t; return e; }
+  drept(x, y, w, h, o = {}) { const e = el("rect", { x, y, width: w, height: h, rx: o.rx || 0, class: "ap " + (o.cls || "") }, this.g); if (o.on) this.up.push(() => e.classList.toggle("activ", !!o.on())); return e; }
+  // contact vertical de 12 unitati; o = {inchis, nc, fel, et, sub, borne, st, click, dx}
+  contact(x, y, o = {}) {
+    const st = o.st || 0, g = el("g", { class: "contact" + (o.click ? " apasa" : "") }, this.g);
+    const sus = el("line", { x1: x, y1: y, x2: x, y2: y + 3, class: "fir" }, g), jos = el("line", { x1: x, y1: y + 9, x2: x, y2: y + 12, class: "fir" }, g);
+    const lama = el("line", { x1: x, y1: y + 9, x2: x, y2: y + 3, class: "lama" }, g);
+    if (o.nc) el("line", { x1: x, y1: y + 3, x2: x + 2.6, y2: y + 3, class: "fir fix" }, g);
+    if (o.fel === "contactor") el("path", { d: `M${x - 1.1},${y + 3} a1.1,1.1 0 0 1 2.2,0`, class: "fir fix", fill: "none" }, g);
+    if (o.fel === "intr") el("path", { d: `M${x - 1},${y + 2} l2,2 M${x + 1},${y + 2} l-2,2`, class: "fir fix" }, g);
+    if (o.buton) el("path", { d: `M${x - 8.5},${y + 6} l4.6,0 M${x - 8.5},${y + 4.6} l0,2.8`, class: "fir fix" }, g);
+    if (o.click) { el("rect", { x: x - 10, y: y - 1, width: 16, height: 14, fill: "transparent" }, g); g.addEventListener("click", o.click); }
+    if (o.et) this.txt(o.dreapta ? x + 3 : x - (o.dx || 5), y + 7, o.et, { anc: o.dreapta ? "start" : "end", m: 3.1, cls: "b" });
+    if (o.sub) this.txt(x + (o.dreapta ? 11 : 4.5), y + (o.borne ? 7 : 7), o.sub, { m: 2.4, cls: "gri" });
+    if (o.borne) { this.txt(x + (o.nc ? 4 : 1.2), y + 2.6, o.borne[0], { m: 2, cls: "gri" }); this.txt(x + 1.2, y + 11.6, o.borne[1], { m: 2, cls: "gri" }); }
+    this.up.push(() => {
+      const inch = !!val(o.inchis), s = val(st);
+      if (o.nc) { lama.setAttribute("x2", inch ? x + 1.8 : x - 3.2); lama.setAttribute("y2", inch ? y + 2.6 : y + 3.8); } else { lama.setAttribute("x2", inch ? x : x - 3.2); lama.setAttribute("y2", inch ? y + 3 : y + 3.4); }
+      const sj = inch ? s : 0, c = q => "fir" + (q === 2 ? " curent" : q === 1 ? " tens" : ""), alim = c(s === 2 && !inch ? 1 : s);
+      (o.dejos ? jos : sus).setAttribute("class", alim); (o.dejos ? sus : jos).setAttribute("class", c(sj)); lama.setAttribute("class", "lama" + (inch && s ? " tens" : ""));
+    });
+  }
+  poli3(xs, y, fel, inchis, st, et, sub, xe) { xs.forEach(x => this.contact(x, y, { fel, inchis, st })); el("line", { x1: xs[0] - 1.6, y1: y + 6.2, x2: xs[2] - 1.6, y2: y + 6.2, class: "leg" }, this.g);
+    this.txt(xe, y + 6.4, et, { m: 3.4, cls: "b" }); if (sub) this.txt(xe, y + 10.4, sub, { m: 2.5, cls: "gri" }); }
+  bobina(x, y, et, on, sub, timp) { this.drept(x - 6, y, 12, 7, { on, cls: "bobina" }); if (timp) { this.drept(x - 9, y, 3, 7, { on, cls: "bobina" }); el("path", { d: `M${x - 9},${y} l3,7 M${x - 6},${y} l-3,7`, class: "fir fix" }, this.g); }
+    this.txt(x - (timp ? 11 : 8), y + 5, et, { anc: "end", m: 3.2, cls: "b" }); if (sub) this.txt(x - 2, y + 13.5, sub, { anc: "end", m: 2.5, cls: "gri" }); }
+  motor(cx, cy, r, rpm, lit = "M") { el("circle", { cx, cy, r, class: "ap" }, this.g); const ac = el("line", { x1: cx, y1: cy, x2: cx, y2: cy - r + 1, class: "ac" }, this.g);
+    this.txt(cx, cy + 1 + r * 0.42, lit === "M" ? "M 3~" : lit, { anc: "middle", m: r * 0.36, cls: "b" }); let u = 0, tp = performance.now();
+    this.up.push(() => { const t = performance.now(); u = (u + val(rpm) / 60 * 360 * (t - tp) / 1000 / 25) % 360; tp = t; ac.setAttribute("transform", `rotate(${u} ${cx} ${cy})`); }); }
+  lampa(cx, cy, on, et, cls = "") { const e = el("circle", { cx, cy, r: 2.6, class: "lamp " + cls }, this.g); el("path", { d: `M${cx - 1.8},${cy - 1.8} l3.6,3.6 M${cx + 1.8},${cy - 1.8} l-3.6,3.6`, class: "fir fix" }, this.g);
+    if (et) this.txt(cx + 4.5, cy + 1, et, { m: 2.6 }); this.up.push(() => e.classList.toggle("activ", !!on())); }
+  trei(x, y) { for (const k of [-1.4, 0, 1.4]) el("line", { x1: x - 1.8, y1: y + k + 1.2, x2: x + 1.8, y2: y + k - 1.2, class: "fir fix" }, this.g); }
+  sageata(x, y, st) { const e = el("path", { d: `M${x},${y} l-2.2,-4.4 l4.4,0 z`, class: "sag" }, this.g); this.up.push(() => e.classList.toggle("tens", !!val(st))); }
+  actualizeaza() { for (const f of this.up) f(); }
+}
+
+</script>
+<script>
+// =====================================================================
+//  scheme.js - schemele de forta si de comanda ale celor cinci instalatii, legate de modelul care ruleaza
+// =====================================================================
+"use strict";
+const nz = (x, z = 0) => Number(x).toFixed(z).replace(".", ",");
+let apasat = { S0: 0, S1: 0 };
+const acum = () => performance.now();
+const SCHEME = {};
+
+// ===================================================================== 1. stea - triunghi
+SCHEME.stea = {
+  titluri: ["Schema de forță", "Schema de comandă (apăsați pe S1 și pe S0 în schemă)"],
+  forta(K) {
+    const v = () => inst.v, cur = () => v().cur > 0.5, xs = [30, 38, 46], xd = [100, 108, 116], xy = [150, 158, 166], sus = () => cur() ? 2 : 1;
+    const dupaKL = () => v().kl ? (cur() ? 2 : 1) : 0, prinKD = () => v().kd && cur() ? 2 : 1, capete = () => v().kl ? ((v().ky || v().kd) && cur() ? 2 : 1) : 0, spreKY = () => v().kl ? (v().ky && cur() ? 2 : 1) : 0;
+    // inversorul de faze Q0: drept (L1-L2-L3) sau cu L1 si L3 incrucisate (L3-L2-L1); se schimba cu un clic, numai cu motorul oprit
+    const inv = () => inst.sens < 0;
+    xs.forEach((x, k) => { K.txt(x, -19, "L" + (k + 1), { anc: "middle", m: 3.2, cls: "b" }); K.fir([[x, -17], [x, -10]], sus); K.fir([[x, 2], [x, 6]], sus);
+      const drept = K.fir([[x, -10], [x, 2]], sus), cruce = K.fir([[x, -10], [x, -7], [xs[2 - k], -1], [xs[2 - k], 2]], sus);
+      K.up.push(() => { drept.style.display = inv() ? "none" : ""; cruce.style.display = inv() ? "" : "none"; }); });
+    const q0 = el("g", { class: "contact apasa" }, K.g); el("rect", { x: 24, y: -12, width: 28, height: 16, rx: 1.5, class: "ap gol cadru" }, q0); el("rect", { x: 24, y: -12, width: 90, height: 16, fill: "transparent" }, q0);
+    q0.addEventListener("click", () => inst.pune("invers", inst.v.invers ? 0 : 1));
+    K.txt(56, -6.5, "Q0 inversor de faze (clic aici)", { m: 3.2, cls: "b" }); K.txt(56, -2, () => inv() ? "L1 și L3 sunt inversate: succesiunea L3-L2-L1" : "legătură directă: succesiunea L1-L2-L3", { m: 2.6, cls: "gri" });
+    xs.forEach((x, k) => { K.txt(x - 1.4, 9.4, () => "L" + (inv() ? 3 - k : k + 1), { anc: "end", m: 2.4, cls: "b" }); K.fir([[x, 6], [x, 20]], sus); K.fir([[x, 32], [x, 54]], sus); K.fir([[x, 66], [x, 74]], dupaKL); K.fir([[x, 86], [x, 98]], dupaKL); });
+    K.poli3(xs, 20, "intr", true, sus, "Q1", "întreruptor automat", 50);
+    K.poli3(xs, 54, "contactor", () => v().kl, sus, "KL", "contactor de linie", 50);
+    K.drept(25, 74, 26, 12); xs.forEach(x => el("path", { d: `M${x},74 l0,3.5 l2.4,0 l0,5 l-2.4,0 l0,3.5`, class: "fir fix", fill: "none" }, K.g)); K.txt(54, 81, "F1", { m: 3.4, cls: "b" }); K.txt(54, 85, "releu termic", { m: 2.5, cls: "gri" });
+    xs.forEach((x, k) => { const y = [40, 43, 46][k]; K.nod(x, y, 1); K.fir([[x, y], [xd[k], y], [xd[k], 54]], prinKD); });
+    K.poli3(xd, 54, "contactor", () => v().kd, prinKD, "KD", "contactor de triunghi", 120);
+    xy.forEach(x => K.contact(x, 54, { fel: "contactor", inchis: () => v().ky, st: spreKY, dejos: true })); el("line", { x1: xy[0] - 1.6, y1: 60.2, x2: xy[2] - 1.6, y2: 60.2, class: "leg" }, K.g);
+    K.txt(170, 60.4, "KY", { m: 3.4, cls: "b" }); K.txt(170, 64.4, "contactor de stea", { m: 2.5, cls: "gri" });
+    const stea = () => v().ky && cur() ? 2 : 0; K.fir([[xy[0], 54], [xy[0], 48], [xy[2], 48], [xy[2], 54]], stea); K.fir([[xy[1], 54], [xy[1], 48]], stea); K.nod(xy[1], 48, stea); K.txt(158, 45, "punctul de stea", { anc: "middle", m: 2.5, cls: "gri" });
+    K.drept(20, 98, 36, 26, { rx: 2 }); K.motor(38, 111, 8.5, () => v().tur * inst.sens);
+    ["U1", "V1", "W1"].forEach((n, k) => K.txt(xs[k], 102.6, n, { anc: "middle", m: 2.4 })); ["W2", "U2", "V2"].forEach((n, k) => K.txt(xs[k], 122.8, n, { anc: "middle", m: 2.4 }));
+    K.txt(2, 108, "M1", { m: 3.4, cls: "b" }); K.txt(2, 113, "15 kW", { m: 2.5, cls: "gri" }); K.txt(2, 117, "400 V Δ, 29 A", { m: 2.5, cls: "gri" });
+    xs.forEach((x, k) => { const y = [128, 132, 136][k]; K.fir([[x, 124], [x, y], [xd[k], y]], capete); K.fir([[xd[k], y], [xy[k], y], [xy[k], 66]], spreKY); K.fir([[xd[k], 66], [xd[k], y]], () => v().kd && cur() ? 2 : (v().kl ? 1 : 0)); K.nod(xd[k], y, capete); });
+    K.txt(122, 9, () => "I = " + nz(v().cur, 1) + " A", { m: 4.4, cls: "b val" }); K.txt(160, 9, () => "n = " + nz(v().tur) + " rot/min", { m: 4.4, cls: "b val" });
+    K.txt(122, 16, () => "Conexiune: " + (v().ky ? "STEA (230 V pe înfășurare)" : v().kd ? "TRIUNGHI (400 V pe înfășurare)" : "motor nealimentat"), { m: 3.2, cls: "b" });
+    K.txt(122, 22, () => "Cuplu " + nz(v().cup) + " Nm;  încălzirea releului termic " + nz(v().inc) + " %", { m: 2.8 });
+    K.txt(122, 33, () => "Sens de rotație: " + (inst.sens < 0 ? "spre STÂNGA (L3-L2-L1)" : "spre dreapta (L1-L2-L3)"), { m: 3, cls: "b val" });
+    K.txt(122, 27.5, () => v().varf > 0.5 ? "Vârf la trecerea în triunghi: " + nz(v().varf) + " A" : "", { m: 2.8, cls: "b rosu" });
+    K.txt(2, 146, "Roșu = sub tensiune; liniuțe care curg = trece curent; gri = fără tensiune.", { m: 2.6, cls: "gri" });
+  },
+  comanda(K) {
+    const v = () => inst.v, st = () => inst.st, bus = () => st() >= 1 && st() <= 3, dF1 = () => st() !== 4 ? (bus() ? 2 : 1) : 0, b = () => bus() ? 1 : 0;
+    K.txt(8, 9, "L1", { m: 3.2, cls: "b" }); K.fir([[14, 8], [22, 8]], 1); K.drept(22, 6.4, 8, 3.2); K.txt(26, 4.6, "F2", { anc: "middle", m: 3, cls: "b" }); K.fir([[30, 8], [44, 8], [44, 12]], () => bus() ? 2 : 1);
+    K.contact(44, 12, { nc: true, inchis: () => st() !== 4, st: () => bus() ? 2 : 1, et: "F1", borne: ["95", "96"], dx: 13, click: () => { inst.v.rearmare = 1; } }); K.txt(54, 19, "contactul NC al releului termic (clic = rearmare)", { m: 2.4, cls: "gri" });
+    K.fir([[44, 24], [44, 28]], dF1);
+    K.contact(44, 28, { nc: true, inchis: () => acum() > apasat.S0, st: dF1, et: "S0", borne: ["21", "22"], dx: 11, buton: true, click: () => { apasat.S0 = acum() + 350; inst.v.oprire = 1; } }); K.txt(54, 35, "buton de oprire", { m: 2.4, cls: "gri" });
+    const dS0 = () => acum() > apasat.S0 ? dF1() : 0;
+    K.fir([[44, 40], [44, 48]], dS0); K.nod(44, 44, dS0); K.fir([[44, 44], [64, 44], [64, 48]], dS0);
+    K.contact(44, 48, { inchis: () => acum() < apasat.S1, st: dS0, et: "S1", borne: ["13", "14"], dx: 11, buton: true, click: () => { apasat.S1 = acum() + 350; inst.v.pornire = 1; } }); K.txt(33, 59.5, "buton de pornire", { anc: "end", m: 2.4, cls: "gri" });
+    K.contact(64, 48, { inchis: () => v().kl, st: dS0, et: "KL", borne: ["53", "54"], dreapta: true, sub: "automenținere" });
+    K.fir([[44, 60], [44, 106]], () => bus() ? 2 : 0); K.fir([[64, 60], [64, 64]], b); K.fir([[44, 64], [162, 64]], b); K.nod(44, 64, b); K.nod(64, 64, b);
+    [82, 116, 150].forEach(x => { K.nod(x, 64, b); K.fir([[x, 64], [x, 68]], b); }); K.fir([[162, 64], [162, 68]], b);
+    const cy = () => v().ky ? 2 : 0, cd = () => st() === 3 ? 2 : 0, cl = () => v().kl ? 2 : 0;
+    K.contact(82, 68, { inchis: () => st() === 1, st: () => st() === 1 ? 2 : b(), et: "KT", borne: ["17", "18"] }); K.fir([[82, 80], [82, 84]], cy);
+    K.contact(82, 84, { nc: true, inchis: () => !v().kd, st: cy, et: "KD", borne: ["21", "22"] }); K.fir([[82, 96], [82, 106]], cy);
+    K.contact(116, 68, { inchis: () => st() === 3, st: () => st() === 3 ? 2 : b(), et: "KT", borne: ["17", "28"] }); K.fir([[116, 80], [116, 84]], cd);
+    K.contact(116, 84, { nc: true, inchis: () => !v().ky, st: cd, et: "KY", borne: ["21", "22"] }); K.fir([[116, 96], [116, 106]], cd);
+    K.contact(150, 68, { inchis: () => v().kl, st: () => v().kl ? 2 : b(), et: "KL", borne: ["13", "14"] }); K.contact(162, 68, { inchis: () => v().ky, st: () => v().ky ? 2 : b(), et: "KY", borne: ["13", "14"], dreapta: true });
+    K.fir([[162, 80], [162, 86], [150, 86]], () => v().ky ? 2 : 0); K.nod(150, 86, cl); K.fir([[150, 80], [150, 106]], cl);
+    K.bobina(44, 106, "KT", bus, "releu de timp", true); K.bobina(82, 106, "KY", () => v().ky, "stea"); K.bobina(116, 106, "KD", () => st() === 3, "triunghi"); K.bobina(150, 106, "KL", () => v().kl, "linie");
+    [[44, () => bus() ? 2 : 0], [82, cy], [116, cd], [150, cl]].forEach(([x, s]) => { K.fir([[x, 113], [x, 128]], s); K.nod(x, 128); });
+    K.fir([[14, 128], [162, 128]], 0); K.txt(8, 129, "N", { m: 3.2, cls: "b" });
+    K.txt(172, 76, () => st() === 1 ? "t1: " + nz(inst.t, 1) + " s din " + nz(v().tstea, 1) + " s" : st() === 2 ? "pauza t2" : st() === 3 ? "t1 și t2 încheiate" : "", { m: 2.8, cls: "b val" });
+    K.txt(172, 92, "interblocare:", { m: 2.6, cls: "b rosu" }); K.txt(172, 96, "KD în circuitul lui KY,", { m: 2.4, cls: "rosu" }); K.txt(172, 100, "KY în circuitul lui KD", { m: 2.4, cls: "rosu" });
+    K.txt(100, 6, () => "Starea: " + inst.stare, { m: 3.2, cls: "b val" });
+  }
+};
+
+// ===================================================================== 2. AAR
+SCHEME.aar = {
+  titluri: ["Schema de forță (monofilară)", "Schema de comandă, de principiu"],
+  forta(K) {
+    const v = () => inst.v, xr = 60, xg = 140, ur = () => v().ur > 300, ug = () => v().ug > 300;
+    const sr = () => ur() ? (v().k1 ? 2 : 1) : 0, sg = () => ug() ? (v().k2 ? 2 : 1) : 0, dr = () => ur() && v().k1 ? 2 : 0, dg = () => ug() && v().k2 ? 2 : 0;
+    el("path", { d: `M${xr - 7},10 l14,0 M${xr},6 l0,8`, class: "fir fix" }, K.g); K.txt(xr, 4.2, "Rețea 3×400/230 V", { anc: "middle", m: 3.2, cls: "b" });
+    K.motor(xg, 14, 8, () => v().fg * 30, "G 3~"); K.txt(xg + 11, 12, "G1 grup electrogen", { m: 3.2, cls: "b" }); K.txt(xg + 11, 16.5, "20 kVA", { m: 2.6, cls: "gri" });
+    [[xr, 14, sr, dr, "Q1", "K1", "contactor de rețea", () => v().k1], [xg, 22, sg, dg, "Q2", "K2", "contactor de grup", () => v().k2]].forEach(([x, y0, s, d, q, k, sub, inch]) => {
+      K.fir([[x, y0], [x, 30]], s); K.trei(x, 26); K.contact(x, 30, { fel: "intr", inchis: true, st: s }); K.txt(x + 4, 37.5, q, { m: 3.4, cls: "b" });
+      K.fir([[x, 42], [x, 52]], s); K.contact(x, 52, { fel: "contactor", inchis: inch, st: s }); K.txt(x + 4, 59.5, k, { m: 3.4, cls: "b" }); K.txt(x + 4, 63.5, sub, { m: 2.5, cls: "gri" }); K.fir([[x, 64], [x, 86]], d); });
+    K.fir([[xr, 69.5], [xg, 69.5]], 0, "leg2"); K.txt(100, 76, "interblocare: K1 și K2 niciodată împreună", { anc: "middle", m: 2.6, cls: "b rosu" });
+    K.fir([[40, 86], [160, 86]], () => v().alim ? 2 : 0, "gros"); K.txt(162, 87, "bara consumatorilor", { m: 2.6, cls: "gri" });
+    [62, 100, 138].forEach(x => { K.fir([[x, 86], [x, 98]], () => v().alim ? 2 : 0); K.sageata(x, 100, () => v().alim); });
+    K.drept(84, 28, 32, 22, { rx: 1.5, cls: "cutie" }); K.txt(100, 37, "AAR", { anc: "middle", m: 4, cls: "b" }); K.txt(100, 42.5, () => v().auto ? "automat" : "MANUAL", { anc: "middle", m: 2.6 }); K.txt(100, 47, () => v().ramas > 0 ? "mai sunt " + nz(v().ramas) + " s" : "", { anc: "middle", m: 2.6, cls: "val b" });
+    K.txt(6, 30, () => "U = " + nz(v().ur) + " V", { m: 3.6, cls: "b val" }); K.txt(164, 30, () => "U = " + nz(v().ug) + " V", { m: 3.6, cls: "b val" }); K.txt(164, 35.5, () => "f = " + nz(v().fg, 1) + " Hz", { m: 3.6, cls: "b val" });
+    K.txt(100, 106, () => "Consumatori: " + (v().alim ? nz(v().p, 1) + " kW, alimentați " + (v().k1 ? "din rețea" : "din grup") : "NEALIMENTAȚI"), { anc: "middle", m: 3.4, cls: "b val" });
+    K.txt(100, 113, () => "Starea: " + inst.stare, { anc: "middle", m: 3.2, cls: "b" }); K.txt(164, 40.5, () => "combustibil " + nz(v().comb) + " %", { m: 2.6 });
+  },
+  comanda(K) {
+    const v = () => inst.v, buna = () => v().ur >= v().umin, gbun = () => v().ug > 380 && v().fg > 48.5, cer = () => (inst.st >= 2 && inst.st <= 5) || inst.tproba > 0, trec = () => inst.st === 3 || inst.st === 4;
+    const coloana = (x, titlu, alim, rand, bob, bon, sub) => {
+      K.txt(x, 6, titlu, { anc: "middle", m: 2.8, cls: "b" }); let s = alim, y = 10; const lant = [];
+      rand.forEach(r => { const prev = s; lant.push(prev); s = (p => () => p() && r.inchis() ? p() : 0)(prev); });
+      const sf = s; let cur = alim; y = 10;
+      rand.forEach((r, k) => { const p = lant[k]; K.fir([[x, y], [x, y + 4]], () => p() ? (sf() ? 2 : 1) : 0); K.contact(x, y + 4, { nc: r.nc, inchis: r.inchis, st: () => p() ? (sf() ? 2 : 1) : 0, et: r.et, fel: "" }); K.txt(x + 5, y + 11, r.sub, { m: 2.3, cls: "gri" }); y += 16; });
+      K.fir([[x, y], [x, y + 6]], () => sf() ? 2 : 0); K.bobina(x, y + 6, bob, bon, sub); K.fir([[x, y + 13], [x, 96]], () => sf() ? 2 : 0); K.nod(x, 96);
+    };
+    coloana(34, "alimentat din rețea", () => v().ur > 100 ? 1 : 0, [{ et: "KU", inchis: buna, sub: "releu de tensiune: rețeaua este bună" }, { et: "K2", nc: true, inchis: () => !v().k2, sub: "interblocare" }], "K1", () => v().k1, "contactor de rețea");
+    coloana(100, "alimentat din grup", () => v().ug > 100 ? 1 : 0, [{ et: "KG", inchis: gbun, sub: "tensiunea și frecvența grupului bune" }, { et: "KA", inchis: trec, sub: "automatul cere trecerea pe grup" }, { et: "K1", nc: true, inchis: () => !v().k1, sub: "interblocare" }], "K2", () => v().k2, "contactor de grup");
+    coloana(166, "din bateria grupului", () => 1, [{ et: "KA", inchis: cer, sub: "automatul cere grupul" }], "KP", cer, "pornirea grupului");
+    K.fir([[14, 96], [186, 96]], 0); K.txt(100, 103, "Schemă de principiu: arată condițiile pe care le pune automatul AAR, nu cablarea unui aparat anume.", { anc: "middle", m: 2.5, cls: "gri" });
+  }
+};
+
+// ===================================================================== 3. compensare
+SCHEME.cosfi = {
+  titluri: ["Schema de forță (monofilară)", "Comanda treptelor"],
+  forta(K) {
+    const v = () => inst.v, d = () => inst.d, xs = [52, 76, 100, 124, 148, 172];
+    K.txt(8, 9, "de la rețea", { m: 2.6, cls: "gri" }); K.fir([[30, 12], [30, 22]], 2); K.trei(30, 16); el("circle", { cx: 30, cy: 25, r: 3.2, class: "ap gol" }, K.g); K.txt(25, 26, "TC", { anc: "end", m: 3, cls: "b" }); K.fir([[30, 28], [30, 38]], 2);
+    K.fir([[10, 38], [192, 38]], 2, "gros"); K.fir([[14, 38], [14, 52]], 2); K.sageata(14, 54, 1); K.txt(4, 59, "receptoare", { m: 2.5, cls: "gri" });
+    K.txt(4, 64, () => "P = " + nz(v().p, 1) + " kW", { m: 3, cls: "b val" }); K.txt(4, 68.5, () => v().util ? "utilaj mare pornit" : "", { m: 2.5, cls: "rosu b" });
+    K.drept(48, 6, 60, 24, { rx: 1.5, cls: "cutie" }); K.txt(51, 12, "Regulator de factor de putere", { m: 2.8, cls: "b" });
+    K.txt(51, 18, () => "cos φ = " + nz(v().cf, 3) + (v().q < 0 ? " capacitiv" : " inductiv"), { m: 3.6, cls: "b val" }); K.txt(51, 23, () => "Q din rețea = " + nz(v().q, 1) + " kvar", { m: 3, cls: "b" }); K.txt(51, 27.5, () => "I = " + nz(v().i, 1) + " A (fără baterie " + nz(v().inec, 1) + " A)", { m: 2.6 });
+    K.txt(114, 12, () => "Trepte comandate: " + v().trepte, { m: 3, cls: "b" }); K.txt(114, 17, () => "Puterea reală a bateriei: " + nz(v().qb) + " kvar", { m: 3, cls: "b val" }); K.txt(114, 22, () => "Energie reactivă peste limită: " + nz(v().er, 2) + " kvarh", { m: 2.6 });
+    xs.forEach((x, k) => {
+      const fizic = () => !!(inst.on[k] || (k === 1 && d().lipit)), s = () => fizic() ? (k === 2 && d().ars ? 1 : 2) : 0;
+      K.nod(x, 38, 1); K.fir([[x, 38], [x, 44]], () => s() === 2 ? 2 : 1); K.drept(x - 1.6, 44, 3.2, 8); K.fir([[x, 44], [x, 52]], () => s() === 2 ? 2 : 1); K.fir([[x, 52], [x, 58]], () => s() === 2 ? 2 : 1);
+      K.contact(x, 58, { fel: "contactor", inchis: fizic, st: () => s() === 2 ? 2 : 1 }); K.txt(x + 3.5, 65.5, "K" + (k + 1), { m: 3, cls: "b" }); K.fir([[x, 70], [x, 80]], s);
+      const c = el("path", { d: `M${x - 5},80 l10,0 M${x - 5},83 l10,0`, class: "cond" }, K.g); K.up.push(() => c.setAttribute("class", "cond" + (s() === 2 ? " activ" : "")));
+      K.txt(x, 90, () => s() === 2 ? "10 kvar" : fizic() ? "0 kvar" : "—", { anc: "middle", m: 2.6, cls: "b" });
+    });
+    K.txt(100, 99, "Contactorul desenat închis = treapta este conectată fizic. Condensatorul colorat = treapta dă putere reactivă.", { anc: "middle", m: 2.5, cls: "gri" });
+  },
+  comanda(K) {
+    const v = () => inst.v, xs = [40, 66, 92, 118, 144, 170];
+    K.txt(8, 8, "L1", { m: 3.2, cls: "b" }); K.fir([[14, 7], [186, 7]], 1); K.drept(26, 14, 158, 22, { rx: 1.5, cls: "cutie" }); K.fir([[34, 7], [34, 14]], 1);
+    K.txt(30, 21, () => "Regulator: " + (v().auto ? "AUTOMAT" : "MANUAL") + ", cos φ dorit " + nz(v().tinta, 2) + ", întârziere " + nz(v().intarz) + " s", { m: 3, cls: "b" });
+    K.txt(30, 27, () => { const p = v().p, qd = p * Math.tan(Math.acos(v().tinta)), dif = v().q - qd; return "Abaterea de putere reactivă: " + nz(dif, 1) + " kvar  (comută la peste ±6,6 kvar)"; }, { m: 2.8, cls: "val b" });
+    K.txt(30, 32.5, () => v().auto ? "Timp de la ultima comutare: " + nz(inst.t) + " s" : "Treptele se comandă din butoanele „Treaptă în plus / în minus”", { m: 2.6 });
+    xs.forEach((x, k) => { const on = () => !!inst.on[k], s = () => on() ? 2 : 0; K.txt(x, 40.5, String(k + 1), { anc: "middle", m: 2.4, cls: "gri" }); K.fir([[x, 36], [x, 54]], s); K.bobina(x, 54, "K" + (k + 1), on); K.fir([[x, 61], [x, 74]], s); K.nod(x, 74); });
+    K.fir([[14, 74], [186, 74]], 0); K.txt(8, 75, "N", { m: 3.2, cls: "b" });
+    K.txt(100, 82, "Regulatorul alimentează bobina contactorului fiecărei trepte. Prima treaptă conectată este prima deconectată.", { anc: "middle", m: 2.5, cls: "gri" });
+  }
+};
+
+// ===================================================================== 4. pompe
+SCHEME.pompe = {
+  titluri: ["Instalația: bazinul și pompele", "Schema de forță (stânga) și de comandă (dreapta)"],
+  forta(K) {
+    const v = () => inst.v, x0 = 34, x1 = 108, yb = 92, hs = 0.26, y = cm => yb - cm * hs;
+    const apa = el("rect", { x: x0 + 0.6, width: x1 - x0 - 1.2, y: yb, height: 0, class: "apa" }, K.g); K.up.push(() => { const h = inst.h * 100 * hs; apa.setAttribute("y", yb - h); apa.setAttribute("height", Math.max(0, h - 0.6)); });
+    el("path", { d: `M${x0},${y(310)} L${x0},${yb} L${x1},${yb} L${x1},${y(310)}`, class: "bazin" }, K.g);
+    [[() => v().nopr, "oprire", "verde"], [() => v().npor, "pornire", "alb"], [() => v().ndoi, "a doua pompă", "port"], [() => 270, "plutitor de nivel înalt", "rosu"]].forEach(([f, et, c]) => {
+      const l = el("line", { x1: x0 - 4, x2: x1 + 4, class: "nivel " + c }, K.g), t = K.txt(x1 + 6, 0, "", { m: 2.7, cls: "b " + c }); K.up.push(() => { const yy = y(f()); l.setAttribute("y1", yy); l.setAttribute("y2", yy); t.setAttribute("y", yy + 1); t.textContent = nz(f()) + " cm  " + et; }); });
+    [50, 80].forEach((x, k) => { const m = () => inst.m[k], curge = () => m() && !inst.d["d" + (k + 1)] && inst.h > 0.05 ? 2 : 0;
+      K.fir([[x + 4, yb - 13], [x + 4, y(318)], [x + 18, y(318)]], curge, "teava"); K.drept(x - 6, yb - 13, 12, 12, { rx: 1.5, on: m, cls: "pompa" }); K.motor(x, yb - 7, 4, () => m() ? 1450 : 0, "P" + (k + 1));
+      K.txt(x, yb + 5, () => m() ? nz(v()["i" + (k + 1)], 1) + " A" : inst.av[k] ? "AVARIE" : "oprită", { anc: "middle", m: 2.8, cls: "b val" }); });
+    K.fir([[10, y(300)], [x0 + 5, y(300)], [x0 + 5, y(282)]], 2, "teava"); K.txt(2, y(306), () => "intră " + nz(v().qi, 1) + " l/s", { m: 2.8, cls: "b val" }); K.txt(118, y(318) + 1, () => "evacuat " + nz(v().qe, 1) + " l/s", { m: 2.8, cls: "b val" });
+    K.drept(x1 - 6, y(300), 4, 300 * hs - 16, { cls: "trad" }); K.txt(122, 59, () => "B1 traductor: " + nz(v().niv) + " cm", { m: 3, cls: "b port" });
+    K.lampa(125, 64.5, () => v().inalt, "plutitor de nivel înalt", "rosu"); K.lampa(125, 71, () => v().av, "avarie pompă", "rosu");
+    K.txt(4, 101, () => "Starea: " + inst.stare + "   |   la rând: pompa " + (inst.urm + 1), { m: 3, cls: "b" });
+  },
+  comanda(K) {
+    const v = () => inst.v;
+    K.txt(4, 9, "3×400 V", { m: 2.6, cls: "gri" }); K.fir([[20, 12], [84, 12]], 1, "gros");
+    [36, 70].forEach((x, k) => { const m = () => inst.m[k], s = () => m() ? 2 : 1, d = () => m() ? 2 : 0, n = k + 1;
+      K.nod(x, 12, 1); K.fir([[x, 12], [x, 16]], s); K.trei(x, 14.5); K.contact(x, 16, { fel: "intr", inchis: true, st: s }); K.txt(x + 4, 23, "Q" + n, { m: 3, cls: "b" }); K.fir([[x, 28], [x, 32]], s);
+      K.contact(x, 32, { fel: "contactor", inchis: m, st: s }); K.txt(x + 4, 39, "K" + n, { m: 3, cls: "b" }); K.fir([[x, 44], [x, 48]], d); K.drept(x - 4, 48, 8, 7); el("path", { d: `M${x},48 l0,2 l2,0 l0,3 l-2,0 l0,2`, class: "fir fix", fill: "none" }, K.g); K.txt(x + 6, 53, "F" + n, { m: 3, cls: "b" });
+      K.fir([[x, 55], [x, 62]], d); K.motor(x, 70, 8, () => m() ? 1450 : 0); K.txt(x, 84, "pompa " + n, { anc: "middle", m: 2.6 }); K.txt(x, 88.5, () => nz(v()["i" + n], 1) + " A", { anc: "middle", m: 3, cls: "b val" }); });
+    K.txt(108, 9, "L1", { m: 3.2, cls: "b" }); K.fir([[114, 8], [196, 8]], 1);
+    [128, 158].forEach((x, k) => { const m = () => inst.m[k], bun = () => !inst.av[k], n = k + 1, s = () => m() ? 2 : 1;
+      K.nod(x, 8, 1); K.fir([[x, 8], [x, 14]], s); K.contact(x, 14, { inchis: m, st: s, et: "KA" + n }); K.txt(x + 4, 32, "automat: cere pompa " + n, { m: 2.1, cls: "gri" }); K.fir([[x, 26], [x, 36]], () => m() ? 2 : 0);
+      K.contact(x, 36, { nc: true, inchis: bun, st: () => m() ? 2 : 0, et: "F" + n }); K.fir([[x, 48], [x, 56]], () => m() && bun() ? 2 : 0); K.bobina(x, 56, "K" + n, m, "pompa " + n); K.fir([[x, 63], [x, 78]], () => m() ? 2 : 0); K.nod(x, 78); });
+    K.nod(186, 8, 1); K.fir([[186, 8], [186, 14]], 1); K.contact(186, 14, { inchis: () => v().inalt, st: 1, et: "S3" }); K.fir([[186, 26], [186, 53.4]], () => v().inalt ? 2 : 0); K.lampa(186, 56, () => v().inalt, "", "rosu"); K.fir([[186, 58.6], [186, 78]], () => v().inalt ? 2 : 0); K.nod(186, 78);
+    K.txt(186, 66, "H1", { anc: "end", m: 2.8, cls: "b" }); K.txt(196, 86, "nivel înalt", { anc: "end", m: 2.4, cls: "gri" });
+    K.fir([[114, 78], [196, 78]], 0); K.txt(108, 79, "N", { m: 3.2, cls: "b" });
+    K.txt(100, 96, "KA1 și KA2 sunt ieșirile automatului: el hotărăște, după nivel și după rând, care pompă pornește. F1 și F2: contactele NC ale releelor termice.", { anc: "middle", m: 2.3, cls: "gri" });
+  }
+};
+
+// ===================================================================== 5. ventilator cu convertizor
+SCHEME.ventilator = {
+  titluri: ["Schema de forță și instalația", "Bucla de reglare a presiunii"],
+  forta(K) {
+    const v = () => inst.v, s = () => v().merge ? 2 : 1, d = () => v().merge ? 2 : 0;
+    K.txt(30, 7, "L1 L2 L3", { anc: "middle", m: 3, cls: "b" }); K.fir([[30, 9], [30, 14]], s); K.trei(30, 11.5); K.contact(30, 14, { fel: "intr", inchis: true, st: s }); K.txt(34, 21, "Q1", { m: 3.2, cls: "b" }); K.fir([[30, 26], [30, 32]], s);
+    K.drept(8, 32, 44, 26, { rx: 1.5, cls: "cutie" }); K.txt(30, 38, "Convertizor de frecvență", { anc: "middle", m: 2.6, cls: "b" });
+    K.txt(30, 45, () => "f1 = " + nz(v().f, 1) + " Hz", { anc: "middle", m: 4, cls: "b val" }); K.txt(30, 50.5, () => "U1 ≈ " + nz(Math.min(400, v().f * 8)) + " V", { anc: "middle", m: 3.2, cls: "b" }); K.txt(30, 55, () => "U1 / f1 = 8 V/Hz", { anc: "middle", m: 2.4, cls: "gri" });
+    K.fir([[30, 58], [30, 70]], d); K.trei(30, 64); K.motor(30, 80, 9, () => v().n); K.txt(42, 78, () => nz(v().n) + " rot/min", { m: 3.2, cls: "b val" }); K.txt(42, 83, () => nz(v().i, 1) + " A,  " + nz(v().p, 2) + " kW", { m: 3.2, cls: "b val" });
+    K.fir([[39, 80], [41, 80]], 0); el("path", { d: "M78,86 L78,66 L96,58 L192,58 M78,86 L96,94 L192,94", class: "bazin" }, K.g);
+    const pal = el("g", {}, K.g); for (let k = 0; k < 6; k++) el("path", { d: "M100,76 q5,-9 2,-15 q-6,5 -2,15", transform: `rotate(${k * 60} 100 76)`, class: "pala" }, pal); el("circle", { cx: 100, cy: 76, r: 2.2, class: "ap" }, K.g);
+    let u = 0, tp = performance.now(); K.up.push(() => { const t = performance.now(); u = (u + (inst.d.curea ? 0 : v().n) / 60 * 360 * (t - tp) / 1000 / 12) % 360; tp = t; pal.setAttribute("transform", `rotate(${u} 100 76)`); });
+    K.fir([[62, 80], [78, 80]], 0, "leg2"); K.txt(70, 77.5, "curea", { anc: "middle", m: 2.3, cls: "gri" });
+    [70, 80, 90].forEach(yy => K.fir([[116, yy], [150, yy]], () => v().q > 100 ? 2 : 0, "aer")); K.txt(134, 66, () => "debit " + nz(v().q) + " m³/h", { anc: "middle", m: 3, cls: "b val" });
+    const cl = el("line", { x1: 172, y1: 63, x2: 172, y2: 89, class: "clapeta" }, K.g); K.up.push(() => cl.setAttribute("transform", `rotate(${90 - v().cl * 0.9} 172 76)`)); K.txt(172, 100, () => "clapete " + nz(v().cl) + " %", { anc: "middle", m: 2.6 });
+    el("circle", { cx: 150, cy: 50, r: 5, class: "ap trad" }, K.g); K.txt(150, 51.2, "p", { anc: "middle", m: 3.4, cls: "b" }); K.fir([[150, 55], [150, 58]], 0); K.txt(158, 48, "B1 traductor", { m: 2.6, cls: "port b" }); K.txt(158, 53, () => nz(v().pr) + " Pa", { m: 3.6, cls: "b val" });
+    K.txt(100, 108, () => "Starea: " + inst.stare, { anc: "middle", m: 3.2, cls: "b" });
+  },
+  comanda(K) {
+    const v = () => inst.v, s = () => v().merge ? 2 : 0;
+    const cut = (x, y, w, t1, f2) => { K.drept(x, y, w, 18, { rx: 1.5, cls: "cutie" }); K.txt(x + w / 2, y + 6.5, t1, { anc: "middle", m: 2.7, cls: "b" }); K.txt(x + w / 2, y + 13.5, f2, { anc: "middle", m: 3.6, cls: "b val" }); };
+    cut(4, 12, 38, "Presiunea prescrisă", () => nz(v().pp) + " Pa"); K.fir([[42, 21], [56, 21]], s);
+    el("circle", { cx: 60, cy: 21, r: 4, class: "ap" }, K.g); K.txt(60, 22.3, "−", { anc: "middle", m: 4, cls: "b" }); K.txt(60, 13.5, () => "abatere " + nz(Math.round(v().pp - v().pr) || 0) + " Pa", { anc: "middle", m: 2.5, cls: "b val" }); K.fir([[64, 21], [76, 21]], s);
+    cut(76, 12, 40, "Regulator PI", () => v().auto ? "automat" : "MANUAL"); K.fir([[116, 21], [130, 21]], s);
+    cut(130, 12, 40, "Convertizor", () => nz(v().f, 1) + " Hz"); K.fir([[170, 21], [182, 21], [182, 44]], s);
+    cut(160, 44, 38, "Ventilator + tubulatură", () => nz(v().n) + " rot/min"); K.fir([[160, 53], [118, 53]], s);
+    cut(80, 44, 38, "Traductor B1", () => nz(v().pr) + " Pa"); K.fir([[80, 53], [60, 53], [60, 25]], s);
+    K.txt(4, 44, () => "Frecvența minimă 15 Hz, maximă " + (inst.d.limita ? "35" : "50") + " Hz", { m: 2.6 }); K.txt(4, 49, "Rampa convertizorului: 5 Hz/s", { m: 2.6 });
+    K.txt(4, 60, () => "Putere acum: " + nz(v().p, 2) + " kW", { m: 3, cls: "b val" }); K.txt(4, 65, () => "La 50 Hz ar fi: " + nz(7.5 * (0.5 + 0.005 * v().cl) + 0.15, 2) + " kW", { m: 3, cls: "b" }); K.txt(4, 70, () => "Energie economisită: " + nz(v().ec, 2) + " kWh", { m: 3, cls: "b" });
+    K.txt(100, 80, "Regulatorul compară presiunea măsurată cu cea prescrisă și schimbă frecvența până când abaterea ajunge la zero.", { anc: "middle", m: 2.5, cls: "gri" });
+  }
+};
+
+</script>
+<script>
+// ui2.js - pagina cu schemele animate: fara lucrari, numai functionare, comenzi si reglaje
+"use strict";
+const $ = id => document.getElementById(id);
+const CUL = ["#4aa3ff", "#f0b23e", "#35c27a"];
+let inst, viteza = 1, ist = [], ultim = performance.now(), rest = 0, tgraf = 0, KF, KC;
+const nr = (x, z) => Number(x).toFixed(z).replace(".", ",");
+
+function alege(k) {
+  inst = new MODEL.LISTA[k](); ist = [];
+  const sc = SCHEME[inst.id];
+  $("sel").value = k; $("nm").textContent = inst.nume; $("ind").textContent = inst.indicatie; $("t1").textContent = sc.titluri[0]; $("t2").textContent = sc.titluri[1];
+  KF = new Kit($("sf"), 200, { stea: 176, aar: 118, cosfi: 104, pompe: 106, ventilator: 112 }[inst.id], inst.id === "stea" ? -26 : 0); sc.forta(KF);
+  KC = new Kit($("sc"), 200, { stea: 134, aar: 108, cosfi: 88, pompe: 100, ventilator: 86 }[inst.id]); sc.comanda(KC);
+  $("ir").innerHTML = inst.ir.map(a => `<div class="i"><div><span>${a.et}</span><b id="v_${a.k}"></b></div><div class="b"><i id="b_${a.k}"></i></div></div>`).join("");
+  $("di").innerHTML = inst.di.map(a => `<div class="lp${a.r ? " ro" : ""}" id="l_${a.k}"><span></span>${a.et}</div>`).join("");
+  $("co").innerHTML = inst.co.map(a => `<button id="c_${a.k}">${a.et}</button>`).join("");
+  $("hr").innerHTML = inst.hr.map(a => `<label class="rg"><span>${a.et}${a.um ? " [" + a.um + "]" : ""}</span><span class="pm"><button data-p="-1">−</button><input id="h_${a.k}" type="number" step="${a.p}" min="${a.min}" max="${a.max}" value="${a.init}"><button data-p="1">+</button></span></label>`).join("");
+  inst.co.forEach(a => $("c_" + a.k).onclick = () => inst.pune(a.k, a.tip === "b" ? 1 : (inst.v[a.k] ? 0 : 1)));
+  inst.hr.forEach(a => { const e = $("h_" + a.k); e.onchange = () => { inst.pune(a.k, e.value); e.value = inst.v[a.k]; };
+    e.parentNode.querySelectorAll("button").forEach(b => b.onclick = () => { inst.pune(a.k, Math.round((inst.v[a.k] + a.p * +b.dataset.p) * 1000) / 1000); e.value = inst.v[a.k]; }); });
+  $("lg").innerHTML = inst.grafic.map((k, j) => { const a = inst.ir.find(x => x.k === k); return `<span><i style="background:${CUL[j]}"></i>${a.et} (0…${a.max} ${a.um})</span>`; }).join("");
+  $("demo").innerHTML = inst.scen.map((s, j) => `<button class="df" data-n="${j + 1}">${s.et}</button>`).join("") + '<button data-n="0">Fără defect</button>';
+  $("demo").querySelectorAll("button").forEach(b => b.onclick = () => { MODEL.ridica_scenariu(inst); MODEL.pune_scenariu(inst, +b.dataset.n); $("demo").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b && +b.dataset.n > 0)); });
+  arata();
+}
+function arata() {
+  $("st").textContent = inst.stare;
+  inst.ir.forEach(a => { $("v_" + a.k).textContent = nr(inst.v[a.k], a.z) + " " + a.um; $("b_" + a.k).style.width = Math.max(0, Math.min(100, Math.abs(inst.v[a.k]) / a.max * 100)) + "%"; });
+  inst.di.forEach(a => $("l_" + a.k).classList.toggle("on", !!inst.v[a.k]));
+  inst.co.forEach(a => $("c_" + a.k).classList.toggle("on", a.tip === "c" && !!inst.v[a.k]));
+  $("jr").textContent = inst.jr.join("\n"); const s = Math.floor(inst.ceas); $("ceas").textContent = Math.floor(s / 60) + " min " + (s % 60) + " s";
+  KF.actualizeaza(); KC.actualizeaza();
+}
+function bataie() {
+  const acum = performance.now(); rest += (acum - ultim) / 1000 * viteza; ultim = acum;
+  let n = Math.min(Math.floor(rest / inst.pas_s), 6000); rest -= n * inst.pas_s; if (rest > 1) rest = 0;
+  while (n-- > 0) { inst.ceas += inst.pas_s; MODEL.tine_scenariu(inst); inst.pas(inst.pas_s); }
+  arata();
+  if (acum - tgraf > 400 && viteza > 0) { tgraf = acum; ist.push(inst.grafic.map(k => inst.v[k])); if (ist.length > 450) ist.shift(); grafic(); }
+}
+function grafic() {
+  const c = $("cv"), w = c.clientWidth, h = c.clientHeight, d = devicePixelRatio || 1; c.width = w * d; c.height = h * d;
+  const g = c.getContext("2d"); g.scale(d, d); g.strokeStyle = getComputedStyle(document.body).getPropertyValue("--l"); g.lineWidth = 1;
+  for (let j = 0; j <= 4; j++) { g.beginPath(); g.moveTo(0, h * j / 4 + .5); g.lineTo(w, h * j / 4 + .5); g.stroke(); }
+  inst.grafic.forEach((k, j) => { const mx = inst.ir.find(x => x.k === k).max; g.strokeStyle = CUL[j]; g.lineWidth = 2; g.beginPath();
+    ist.forEach((p, n) => { const x = w * n / 449, y = h - 4 - (h - 8) * Math.max(0, Math.min(1, Math.abs(p[j]) / mx)); n ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); });
+}
+window.addEventListener("DOMContentLoaded", () => {
+  $("sel").innerHTML = MODEL.LISTA.map((C, k) => `<option value="${k}">${new C(1).nume}</option>`).join("");
+  $("sel").onchange = e => alege(+e.target.value);
+  document.querySelectorAll("[data-v]").forEach(b => b.onclick = () => { viteza = +b.dataset.v; document.querySelectorAll("[data-v]").forEach(x => x.classList.toggle("on", x === b)); });
+  $("reia").onclick = () => alege(+$("sel").value);
+  const m = location.hash.match(/i=(\d)/); alege(m ? Math.min(4, +m[1]) : 0);
+  setInterval(bataie, 60);
+});
+
+</script>
+</body></html>

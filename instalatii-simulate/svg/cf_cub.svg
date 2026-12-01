@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 100" width="200mm" height="100mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Legea cubului la ventilator">
+<rect width="200" height="100" fill="#ffffff"/>
+<g inkscape:groupmode="layer" inkscape:label="Conductoare">
+<path d="M22.00,78.00 L194.00,78.00" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,62.50 L194.00,62.50" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,47.00 L194.00,47.00" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,31.50 L194.00,31.50" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,16.00 L194.00,16.00" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,78.00 L22.00,79.20" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.40,78.00 L56.40,79.20" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90.80,78.00 L90.80,79.20" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125.20,78.00 L125.20,79.20" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M159.60,78.00 L159.60,79.20" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M194.00,78.00 L194.00,79.20" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,16.00 L22.00,78.00 L194.00,78.00" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Aparate">
+<path d="M22.00,78.00 L25.44,76.76 L28.88,75.52 L32.32,74.28 L35.76,73.04 L39.20,71.80 L42.64,70.56 L46.08,69.32 L49.52,68.08 L52.96,66.84 L56.40,65.60 L59.84,64.36 L63.28,63.12 L66.72,61.88 L70.16,60.64 L73.60,59.40 L77.04,58.16 L80.48,56.92 L83.92,55.68 L87.36,54.44 L90.80,53.20 L94.24,51.96 L97.68,50.72 L101.12,49.48 L104.56,48.24 L108.00,47.00 L111.44,45.76 L114.88,44.52 L118.32,43.28 L121.76,42.04 L125.20,40.80 L128.64,39.56 L132.08,38.32 L135.52,37.08 L138.96,35.84 L142.40,34.60 L145.84,33.36 L149.28,32.12 L152.72,30.88 L156.16,29.64 L159.60,28.40 L163.04,27.16 L166.48,25.92 L169.92,24.68 L173.36,23.44 L176.80,22.20 L180.24,20.96 L183.68,19.72 L187.12,18.48 L190.56,17.24 L194.00,16.00" fill="none" stroke="#1f6fd1" stroke-width="0.70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,12.80 L28.00,12.80" fill="none" stroke="#1f6fd1" stroke-width="0.90" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,78.00 L25.44,77.98 L28.88,77.90 L32.32,77.78 L35.76,77.60 L39.20,77.38 L42.64,77.11 L46.08,76.78 L49.52,76.41 L52.96,75.99 L56.40,75.52 L59.84,75.00 L63.28,74.43 L66.72,73.81 L70.16,73.14 L73.60,72.42 L77.04,71.65 L80.48,70.83 L83.92,69.96 L87.36,69.05 L90.80,68.08 L94.24,67.06 L97.68,66.00 L101.12,64.88 L104.56,63.72 L108.00,62.50 L111.44,61.24 L114.88,59.92 L118.32,58.56 L121.76,57.14 L125.20,55.68 L128.64,54.17 L132.08,52.60 L135.52,50.99 L138.96,49.33 L142.40,47.62 L145.84,45.86 L149.28,44.05 L152.72,42.19 L156.16,40.28 L159.60,38.32 L163.04,36.31 L166.48,34.25 L169.92,32.14 L173.36,29.99 L176.80,27.78 L180.24,25.52 L183.68,23.22 L187.12,20.86 L190.56,18.46 L194.00,16.00" fill="none" stroke="#d9822b" stroke-width="0.70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51.05,12.80 L57.05,12.80" fill="none" stroke="#d9822b" stroke-width="0.90" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,78.00 L25.44,78.00 L28.88,78.00 L32.32,77.99 L35.76,77.97 L39.20,77.94 L42.64,77.89 L46.08,77.83 L49.52,77.75 L52.96,77.64 L56.40,77.50 L59.84,77.34 L63.28,77.14 L66.72,76.91 L70.16,76.64 L73.60,76.33 L77.04,75.97 L80.48,75.56 L83.92,75.11 L87.36,74.60 L90.80,74.03 L94.24,73.41 L97.68,72.72 L101.12,71.97 L104.56,71.14 L108.00,70.25 L111.44,69.28 L114.88,68.24 L118.32,67.11 L121.76,65.90 L125.20,64.61 L128.64,63.22 L132.08,61.75 L135.52,60.18 L138.96,58.51 L142.40,56.73 L145.84,54.86 L149.28,52.88 L152.72,50.78 L156.16,48.58 L159.60,46.26 L163.04,43.82 L166.48,41.25 L169.92,38.56 L173.36,35.75 L176.80,32.80 L180.24,29.72 L183.68,26.50 L187.12,23.15 L190.56,19.65 L194.00,16.00" fill="none" stroke="#cf3030" stroke-width="0.70" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87.85,12.80 L93.85,12.80" fill="none" stroke="#cf3030" stroke-width="0.90" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138.96,16.00 L138.96,78.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<circle cx="138.96" cy="35.84" r="1.10" fill="#1f6fd1" stroke="#1f6fd1" stroke-width="0.40"/>
+<circle cx="138.96" cy="49.36" r="1.10" fill="#d9822b" stroke="#d9822b" stroke-width="0.40"/>
+<circle cx="138.96" cy="58.53" r="1.10" fill="#cf3030" stroke="#cf3030" stroke-width="0.40"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Texte">
+<text x="20.50" y="79.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">0</text>
+<text x="20.50" y="63.50" font-size="2.60" text-anchor="end" fill="#6b7b8c">25</text>
+<text x="20.50" y="48.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">50</text>
+<text x="20.50" y="32.50" font-size="2.60" text-anchor="end" fill="#6b7b8c">75</text>
+<text x="20.50" y="17.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">100</text>
+<text x="22.00" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">0</text>
+<text x="56.40" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">10</text>
+<text x="90.80" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">20</text>
+<text x="125.20" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">30</text>
+<text x="159.60" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">40</text>
+<text x="194.00" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">50</text>
+<text x="22.00" y="8.60" font-size="2.90" text-anchor="start" font-weight="bold" fill="#16202b">Mărimi raportate la valoarea de la 50 Hz [%]</text>
+<text x="29.50" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">debit Q ~ n</text>
+<text x="58.55" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">presiune Δp ~ n²</text>
+<text x="95.35" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">putere P ~ n³</text>
+<text x="108.00" y="98.80" font-size="2.80" text-anchor="middle" fill="#6b7b8c">frecvența f1 [Hz]</text>
+<text x="137.46" y="24.00" font-size="2.70" text-anchor="end" fill="#6b7b8c">34 Hz</text>
+<text x="140.96" y="36.84" font-size="2.60" text-anchor="start" font-weight="bold" fill="#1f6fd1">68 %</text>
+<text x="140.96" y="50.36" font-size="2.60" text-anchor="start" font-weight="bold" fill="#d9822b">46 %</text>
+<text x="140.96" y="59.53" font-size="2.60" text-anchor="start" font-weight="bold" fill="#cf3030">31 %</text>
+</g>
+</svg>

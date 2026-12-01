@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 112" width="200mm" height="112mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Schema monofilară a bateriei de condensatoare în trepte">
+<rect width="200" height="112" fill="#ffffff"/>
+<g inkscape:groupmode="layer" inkscape:label="Conductoare">
+<path d="M30.00,12.00 L30.00,22.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.20,15.80 L31.80,13.40" fill="none" stroke="#16202b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.20,17.20 L31.80,14.80" fill="none" stroke="#16202b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.20,18.60 L31.80,16.20" fill="none" stroke="#16202b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.00,28.00 L30.00,38.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.00,38.00 L192.00,38.00" fill="none" stroke="#16202b" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.00,38.00 L14.00,52.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="70.00" cy="38.00" r="0.9" fill="#16202b"/>
+<path d="M70.00,38.00 L70.00,44.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70.00,52.00 L70.00,58.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70.00,70.00 L70.00,80.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70.00,83.00 L70.00,92.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66.00,92.00 L74.00,92.00" fill="none" stroke="#16202b" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67.60,93.60 L72.40,93.60" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.10,95.20 L70.90,95.20" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100.00" cy="38.00" r="0.9" fill="#16202b"/>
+<path d="M100.00,38.00 L100.00,44.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100.00,52.00 L100.00,58.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100.00,70.00 L100.00,80.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100.00,83.00 L100.00,92.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96.00,92.00 L104.00,92.00" fill="none" stroke="#16202b" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M97.60,93.60 L102.40,93.60" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99.10,95.20 L100.90,95.20" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130.00" cy="38.00" r="0.9" fill="#16202b"/>
+<path d="M130.00,38.00 L130.00,44.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.00,52.00 L130.00,58.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.00,70.00 L130.00,80.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.00,83.00 L130.00,92.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126.00,92.00 L134.00,92.00" fill="none" stroke="#16202b" stroke-width="0.60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M127.60,93.60 L132.40,93.60" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129.10,95.20 L130.90,95.20" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Aparate">
+<g id="TC"><circle cx="30.00" cy="25.00" r="3.20" fill="none" stroke="#16202b" stroke-width="0.50"/><text x="25.00" y="24.50" font-size="3.20" text-anchor="end" font-weight="bold" fill="#16202b">TC</text><text x="25.00" y="28.50" font-size="2.50" text-anchor="end" fill="#6b7b8c">transformator</text><text x="25.00" y="32.00" font-size="2.50" text-anchor="end" fill="#6b7b8c">de curent</text></g>
+<path d="M14,52 l-2.2,-4.4 l4.4,0 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="regulator"><rect x="52.00" y="8.00" width="44.00" height="20.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="74.00" y="16.00" font-size="3.40" text-anchor="middle" font-weight="bold" fill="#16202b">Regulator</text><text x="74.00" y="20.50" font-size="2.70" text-anchor="middle" fill="#16202b">de factor de putere</text><text x="74.00" y="25.00" font-size="2.40" text-anchor="middle" fill="#6b7b8c">măsoară U și I, comandă treptele</text></g>
+<path d="M33.20,25.00 L44.00,25.00 L44.00,18.00 L52.00,18.00" fill="none" stroke="#1f6fd1" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<g id="F1"><rect x="68.40" y="44.00" width="3.20" height="8.00" rx="0.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><path d="M70,44 l0,8" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><text x="73.50" y="49.50" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">F1</text></g>
+<g id="K1"><path d="M70.00,58.00 L70.00,61.00 M70.00,67.00 L66.80,61.40 M70.00,67.00 L70.00,70.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M68.90,61.00 a1.1,1.1 0 0 1 2.2,0" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><text x="73.50" y="65.50" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">K1</text></g>
+<g id="C1"><path d="M70,80 l-5,0 M70,80 l5,0 M70,83 l-5,0 M70,83 l5,0" fill="none" stroke="#16202b" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/><text x="77.00" y="83.00" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">C1</text><text x="77.00" y="87.00" font-size="2.50" text-anchor="start" fill="#6b7b8c">10 kvar</text><rect x="60.50" y="77.50" width="3.00" height="8.00" rx="0.00" fill="#ffffff" stroke="#16202b" stroke-width="0.35"/><path d="M65,80 L62.0,77.5 M65,83 L62.0,85.5" fill="none" stroke="#16202b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M64.00,28.00 L64.00,34.20 L61.00,34.20 L61.00,63.00 L66.20,63.00" fill="none" stroke="#1f6fd1" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<g id="F2"><rect x="98.40" y="44.00" width="3.20" height="8.00" rx="0.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><path d="M100,44 l0,8" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><text x="103.50" y="49.50" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">F2</text></g>
+<g id="K2"><path d="M100.00,58.00 L100.00,61.00 M100.00,67.00 L96.80,61.40 M100.00,67.00 L100.00,70.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.90,61.00 a1.1,1.1 0 0 1 2.2,0" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><text x="103.50" y="65.50" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">K2</text></g>
+<g id="C2"><path d="M100,80 l-5,0 M100,80 l5,0 M100,83 l-5,0 M100,83 l5,0" fill="none" stroke="#16202b" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/><text x="107.00" y="83.00" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">C2</text><text x="107.00" y="87.00" font-size="2.50" text-anchor="start" fill="#6b7b8c">10 kvar</text><rect x="90.50" y="77.50" width="3.00" height="8.00" rx="0.00" fill="#ffffff" stroke="#16202b" stroke-width="0.35"/><path d="M95,80 L92.0,77.5 M95,83 L92.0,85.5" fill="none" stroke="#16202b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M74.00,28.00 L74.00,32.60 L91.00,32.60 L91.00,63.00 L96.20,63.00" fill="none" stroke="#1f6fd1" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<g id="F3"><rect x="128.40" y="44.00" width="3.20" height="8.00" rx="0.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><path d="M130,44 l0,8" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><text x="133.50" y="49.50" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">F3</text></g>
+<g id="K3"><path d="M130.00,58.00 L130.00,61.00 M130.00,67.00 L126.80,61.40 M130.00,67.00 L130.00,70.00" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><path d="M128.90,61.00 a1.1,1.1 0 0 1 2.2,0" fill="none" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/><text x="133.50" y="65.50" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">K3</text></g>
+<g id="C3"><path d="M130,80 l-5,0 M130,80 l5,0 M130,83 l-5,0 M130,83 l5,0" fill="none" stroke="#16202b" stroke-width="0.80" stroke-linecap="round" stroke-linejoin="round"/><text x="137.00" y="83.00" font-size="3.00" text-anchor="start" font-weight="bold" fill="#16202b">C3</text><text x="137.00" y="87.00" font-size="2.50" text-anchor="start" fill="#6b7b8c">10 kvar</text><rect x="120.50" y="77.50" width="3.00" height="8.00" rx="0.00" fill="#ffffff" stroke="#16202b" stroke-width="0.35"/><path d="M125,80 L122.0,77.5 M125,83 L122.0,85.5" fill="none" stroke="#16202b" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M84.00,28.00 L84.00,31.00 L121.00,31.00 L121.00,63.00 L126.20,63.00" fill="none" stroke="#1f6fd1" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Texte">
+<text x="8.00" y="9.00" font-size="2.70" text-anchor="start" fill="#6b7b8c">de la transformator / rețea</text>
+<text x="170.00" y="35.50" font-size="2.70" text-anchor="start" fill="#6b7b8c">bara tabloului</text>
+<text x="8.00" y="57.00" font-size="2.60" text-anchor="start" fill="#6b7b8c">receptoare</text>
+<text x="152.00" y="66.00" font-size="3.00" text-anchor="start" fill="#6b7b8c">… până la 6 trepte</text>
+<text x="100.00" y="103.00" font-size="2.70" text-anchor="middle" fill="#6b7b8c">Fiecare treaptă: siguranțe, contactor, condensator trifazat cu rezistențe de descărcare (dreptunghiul mic).</text>
+<text x="100.00" y="108.00" font-size="2.50" text-anchor="middle" fill="#6b7b8c">Simbolul de sub condensator arată legătura la punctul comun; în realitate condensatoarele treptei sunt legate în triunghi.</text>
+</g>
+</svg>
