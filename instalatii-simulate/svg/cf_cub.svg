@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 100" width="200mm" height="100mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Legea cubului la ventilator">
-<rect width="200" height="100" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 89" width="200mm" height="89mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Legea cubului la ventilator">
+<rect width="200" height="89" fill="#ffffff"/>
 <g inkscape:groupmode="layer" inkscape:label="Conductoare">
 <path d="M22.00,78.00 L194.00,78.00" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22.00,62.50 L194.00,62.50" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
@@ -28,25 +28,25 @@
 <circle cx="138.96" cy="58.53" r="1.10" fill="#cf3030" stroke="#cf3030" stroke-width="0.40"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Texte">
-<text x="20.50" y="79.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">0</text>
-<text x="20.50" y="63.50" font-size="2.60" text-anchor="end" fill="#6b7b8c">25</text>
-<text x="20.50" y="48.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">50</text>
-<text x="20.50" y="32.50" font-size="2.60" text-anchor="end" fill="#6b7b8c">75</text>
-<text x="20.50" y="17.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">100</text>
-<text x="22.00" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">0</text>
-<text x="56.40" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">10</text>
-<text x="90.80" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">20</text>
-<text x="125.20" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">30</text>
-<text x="159.60" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">40</text>
-<text x="194.00" y="82.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">50</text>
-<text x="22.00" y="8.60" font-size="2.90" text-anchor="start" font-weight="bold" fill="#16202b">Mărimi raportate la valoarea de la 50 Hz [%]</text>
-<text x="29.50" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">debit Q ~ n</text>
-<text x="58.55" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">presiune Δp ~ n²</text>
-<text x="95.35" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">putere P ~ n³</text>
-<text x="108.00" y="98.80" font-size="2.80" text-anchor="middle" fill="#6b7b8c">frecvența f1 [Hz]</text>
-<text x="137.46" y="24.00" font-size="2.70" text-anchor="end" fill="#6b7b8c">34 Hz</text>
-<text x="140.96" y="36.84" font-size="2.60" text-anchor="start" font-weight="bold" fill="#1f6fd1">68 %</text>
-<text x="140.96" y="50.36" font-size="2.60" text-anchor="start" font-weight="bold" fill="#d9822b">46 %</text>
-<text x="140.96" y="59.53" font-size="2.60" text-anchor="start" font-weight="bold" fill="#cf3030">31 %</text>
+<text x="20.50" y="79.00" font-size="2.99" text-anchor="end" fill="#6b7b8c">0</text>
+<text x="20.50" y="63.50" font-size="2.99" text-anchor="end" fill="#6b7b8c">25</text>
+<text x="20.50" y="48.00" font-size="2.99" text-anchor="end" fill="#6b7b8c">50</text>
+<text x="20.50" y="32.50" font-size="2.99" text-anchor="end" fill="#6b7b8c">75</text>
+<text x="20.50" y="17.00" font-size="2.99" text-anchor="end" fill="#6b7b8c">100</text>
+<text x="22.00" y="82.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">0</text>
+<text x="56.40" y="82.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">10</text>
+<text x="90.80" y="82.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">20</text>
+<text x="125.20" y="82.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">30</text>
+<text x="159.60" y="82.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">40</text>
+<text x="194.00" y="82.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">50</text>
+<text x="22.00" y="8.60" font-size="3.33" text-anchor="start" font-weight="bold" fill="#16202b">Mărimi raportate la valoarea de la 50 Hz [%]</text>
+<text x="29.50" y="13.80" font-size="3.10" text-anchor="start" fill="#16202b">debit Q ~ n</text>
+<text x="58.55" y="13.80" font-size="3.10" text-anchor="start" fill="#16202b">presiune Δp ~ n²</text>
+<text x="95.35" y="13.80" font-size="3.10" text-anchor="start" fill="#16202b">putere P ~ n³</text>
+<text x="108.00" y="87.40" font-size="3.22" text-anchor="middle" fill="#6b7b8c">frecvența f1 [Hz]</text>
+<text x="137.46" y="24.00" font-size="3.10" text-anchor="end" fill="#6b7b8c">34 Hz</text>
+<text x="140.96" y="36.84" font-size="2.99" text-anchor="start" font-weight="bold" fill="#1f6fd1">68 %</text>
+<text x="140.96" y="50.36" font-size="2.99" text-anchor="start" font-weight="bold" fill="#d9822b">46 %</text>
+<text x="140.96" y="59.53" font-size="2.99" text-anchor="start" font-weight="bold" fill="#cf3030">31 %</text>
 </g>
 </svg>

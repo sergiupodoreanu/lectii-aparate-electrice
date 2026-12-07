@@ -13,19 +13,19 @@
 <path d="M30.00,50.40 L112.00,50.40" fill="none" stroke="#1f6fd1" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2,1.2"/>
 <path d="M30.00,34.80 L112.00,34.80" fill="none" stroke="#d9822b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2,1.2"/>
 <path d="M30.00,21.80 L112.00,21.80" fill="none" stroke="#cf3030" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2,1.2"/>
-<g id="P1"><rect x="44.00" y="79.00" width="12.00" height="12.00" rx="1.50" fill="#f3f5f8" stroke="#16202b" stroke-width="0.50"/><circle cx="50.00" cy="85.00" r="4.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><text x="50.00" y="86.10" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#16202b">P1</text></g>
+<g id="P1"><rect x="44.00" y="79.00" width="12.00" height="12.00" rx="1.50" fill="#f3f5f8" stroke="#16202b" stroke-width="0.50"/><circle cx="50.00" cy="85.00" r="4.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><text x="50.00" y="86.10" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">P1</text></g>
 <path d="M67,9.3 l-3.4,-1.8 l0,3.6 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
-<g id="P2"><rect x="74.00" y="79.00" width="12.00" height="12.00" rx="1.50" fill="#f3f5f8" stroke="#16202b" stroke-width="0.50"/><circle cx="80.00" cy="85.00" r="4.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><text x="80.00" y="86.10" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#16202b">P2</text></g>
+<g id="P2"><rect x="74.00" y="79.00" width="12.00" height="12.00" rx="1.50" fill="#f3f5f8" stroke="#16202b" stroke-width="0.50"/><circle cx="80.00" cy="85.00" r="4.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><text x="80.00" y="86.10" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">P2</text></g>
 <path d="M97,9.3 l-3.4,-1.8 l0,3.6 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
-<g id="B1"><rect x="102.00" y="14.00" width="4.00" height="62.00" rx="0.00" fill="#fff7ec" stroke="#d9822b" stroke-width="0.40"/><text x="114.00" y="14.52" font-size="2.80" text-anchor="start" font-weight="bold" fill="#d9822b">B1 traductor de nivel</text></g>
+<g id="B1"><rect x="102.00" y="14.00" width="4.00" height="62.00" rx="0.00" fill="#fff7ec" stroke="#d9822b" stroke-width="0.40"/><text x="114.00" y="14.52" font-size="3.22" text-anchor="start" font-weight="bold" fill="#d9822b">B1 traductor de nivel</text></g>
 <path d="M39,19.2 l-1.8,-3.4 l3.6,0 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Texte">
-<text x="114.00" y="77.50" font-size="2.80" text-anchor="start" font-weight="bold" fill="#1a8a4a">60 cm   oprire</text>
-<text x="114.00" y="51.50" font-size="2.80" text-anchor="start" font-weight="bold" fill="#1f6fd1">160 cm  pornește pompa care este la rând</text>
-<text x="114.00" y="35.90" font-size="2.80" text-anchor="start" font-weight="bold" fill="#d9822b">220 cm  pornește și a doua pompă</text>
-<text x="114.00" y="22.90" font-size="2.80" text-anchor="start" font-weight="bold" fill="#cf3030">270 cm  plutitor de nivel înalt: alarmă</text>
-<text x="2.00" y="12.44" font-size="2.70" text-anchor="start" fill="#6b7b8c">apa care intră</text>
-<text x="4.00" y="101.00" font-size="2.70" text-anchor="start" fill="#6b7b8c">Histerezisul între 160 cm și 60 cm rărește pornirile. Alternarea împarte egal orele de mers între cele două pompe.</text>
+<text x="114.00" y="77.50" font-size="3.22" text-anchor="start" font-weight="bold" fill="#1a8a4a">60 cm   oprire</text>
+<text x="114.00" y="51.50" font-size="3.22" text-anchor="start" font-weight="bold" fill="#1f6fd1">160 cm  pornește pompa care este la rând</text>
+<text x="114.00" y="35.90" font-size="3.22" text-anchor="start" font-weight="bold" fill="#d9822b">220 cm  pornește și a doua pompă</text>
+<text x="114.00" y="22.90" font-size="3.22" text-anchor="start" font-weight="bold" fill="#cf3030">270 cm  plutitor de nivel înalt: alarmă</text>
+<text x="2.00" y="12.44" font-size="3.10" text-anchor="start" fill="#6b7b8c">apa care intră</text>
+<text x="4.00" y="101.00" font-size="3.10" text-anchor="start" fill="#6b7b8c">Histerezisul între 160 cm și 60 cm rărește pornirile. Alternarea împarte egal orele de mers între cele două pompe.</text>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 128" width="200mm" height="128mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Stația de pompare: nivelul și pompele în timp">
-<rect width="200" height="128" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 117" width="200mm" height="117mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Stația de pompare: nivelul și pompele în timp">
+<rect width="200" height="117" fill="#ffffff"/>
 <g inkscape:groupmode="layer" inkscape:label="Conductoare">
 <path d="M22.00,52.00 L194.00,52.00" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22.00,44.80 L194.00,44.80" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
@@ -31,28 +31,28 @@
 <path d="M44.85,66.80 L50.85,66.80" fill="none" stroke="#1a8a4a" stroke-width="0.90" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Texte">
-<text x="20.50" y="53.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">0</text>
-<text x="20.50" y="45.80" font-size="2.60" text-anchor="end" fill="#6b7b8c">60</text>
-<text x="20.50" y="33.80" font-size="2.60" text-anchor="end" fill="#6b7b8c">160</text>
-<text x="20.50" y="26.60" font-size="2.60" text-anchor="end" fill="#6b7b8c">220</text>
-<text x="20.50" y="20.60" font-size="2.60" text-anchor="end" fill="#6b7b8c">270</text>
-<text x="22.00" y="56.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">0</text>
-<text x="56.40" y="56.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">8</text>
-<text x="90.80" y="56.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">16</text>
-<text x="125.20" y="56.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">24</text>
-<text x="159.60" y="56.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">32</text>
-<text x="194.00" y="56.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">40</text>
-<text x="22.00" y="8.60" font-size="2.90" text-anchor="start" font-weight="bold" fill="#16202b">Nivel [cm]</text>
-<text x="29.50" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">nivel în bazin</text>
-<text x="22.00" y="110.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">0</text>
-<text x="56.40" y="110.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">8</text>
-<text x="90.80" y="110.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">16</text>
-<text x="125.20" y="110.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">24</text>
-<text x="159.60" y="110.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">32</text>
-<text x="194.00" y="110.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">40</text>
-<text x="22.00" y="62.60" font-size="2.90" text-anchor="start" font-weight="bold" fill="#16202b">Pompe (sus = merge)</text>
-<text x="29.50" y="67.80" font-size="2.70" text-anchor="start" fill="#16202b">pompa 1</text>
-<text x="52.35" y="67.80" font-size="2.70" text-anchor="start" fill="#16202b">pompa 2</text>
-<text x="108.00" y="126.80" font-size="2.80" text-anchor="middle" fill="#6b7b8c">timp [min]</text>
+<text x="20.50" y="53.00" font-size="2.99" text-anchor="end" fill="#6b7b8c">0</text>
+<text x="20.50" y="45.80" font-size="2.99" text-anchor="end" fill="#6b7b8c">60</text>
+<text x="20.50" y="33.80" font-size="2.99" text-anchor="end" fill="#6b7b8c">160</text>
+<text x="20.50" y="26.60" font-size="2.99" text-anchor="end" fill="#6b7b8c">220</text>
+<text x="20.50" y="20.60" font-size="2.99" text-anchor="end" fill="#6b7b8c">270</text>
+<text x="22.00" y="56.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">0</text>
+<text x="56.40" y="56.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">8</text>
+<text x="90.80" y="56.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">16</text>
+<text x="125.20" y="56.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">24</text>
+<text x="159.60" y="56.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">32</text>
+<text x="194.00" y="56.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">40</text>
+<text x="22.00" y="8.60" font-size="3.33" text-anchor="start" font-weight="bold" fill="#16202b">Nivel [cm]</text>
+<text x="29.50" y="13.80" font-size="3.10" text-anchor="start" fill="#16202b">nivel în bazin</text>
+<text x="22.00" y="110.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">0</text>
+<text x="56.40" y="110.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">8</text>
+<text x="90.80" y="110.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">16</text>
+<text x="125.20" y="110.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">24</text>
+<text x="159.60" y="110.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">32</text>
+<text x="194.00" y="110.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">40</text>
+<text x="22.00" y="62.60" font-size="3.33" text-anchor="start" font-weight="bold" fill="#16202b">Pompe (sus = merge)</text>
+<text x="29.50" y="67.80" font-size="3.10" text-anchor="start" fill="#16202b">pompa 1</text>
+<text x="52.35" y="67.80" font-size="3.10" text-anchor="start" fill="#16202b">pompa 2</text>
+<text x="108.00" y="115.40" font-size="3.22" text-anchor="middle" fill="#6b7b8c">timp [min]</text>
 </g>
 </svg>

@@ -38,6 +38,7 @@ class Desen:
 
     @staticmethod
     def t(x, y, t, m=3.2, anc="start", gros=False, cul=N, rot=None):
+        m = max(2.7, m * 1.15)      # texte mai mari: se citesc si pe telefon, si pe hartie
         return '<text x="%.2f" y="%.2f" font-size="%.2f" text-anchor="%s"%s fill="%s"%s>%s</text>' % (
             x, y, m, anc, ' font-weight="bold"' if gros else "", cul, ' transform="rotate(%s %.2f %.2f)"' % (rot, x, y) if rot else "", escape(t))
 
@@ -102,14 +103,14 @@ def fig_stea():
     for x, xk, y in zip(xs, xd, (40, 43, 46)):
         d.nod(x, y); d.lin([(x, y), (xk, y), (xk, 54)])
     d.trei_poli("KD", xd, 54, "contactor", "KD", 120)
-    d.txt(120, 65.5, "contactor de triunghi", 2.6, cul=GRI)
+    d.txt(120, 65.5, "contactor", 2.6, cul=GRI); d.txt(120, 69, "de triunghi", 2.6, cul=GRI)
     d.trei_poli("KY", xy, 54, "contactor", "KY", 170)
-    d.txt(170, 65.5, "contactor de stea", 2.6, cul=GRI)
+    d.txt(170, 65.5, "contactor", 2.6, cul=GRI); d.txt(170, 69, "de stea", 2.6, cul=GRI)
     d.lin([(xy[0], 54), (xy[0], 48), (xy[2], 48), (xy[2], 54)]); d.lin([(xy[1], 54), (xy[1], 48)]); d.nod(xy[1], 48)
     d.txt(158, 45, "punctul de stea", 2.6, "middle", cul=GRI)
     # motorul cu cele sase borne
-    d.ap("M1", [d.dr(20, 98, 36, 26, rx=2), d.cerc(38, 111, 8.5), d.t(38, 110.5, "M", 4.2, "middle", True), d.t(38, 115, "3~", 3.2, "middle")]
-         + [d.t(x, 102.6, n, 2.5, "middle") for x, n in zip(xs, ("U1", "V1", "W1"))] + [d.t(x, 122.6, n, 2.5, "middle") for x, n in zip(xs, ("W2", "U2", "V2"))]
+    d.ap("M1", [d.dr(20, 98, 36, 26, rx=2), d.cerc(38, 112.6, 6.6), d.t(38, 112.4, "M", 3.6, "middle", True), d.t(38, 116.6, "3~", 2.6, "middle")]
+         + [d.t(x, 102.4, n, 2.5, "middle") for x, n in zip(xs, ("U1", "V1", "W1"))] + [d.t(x, 122.6, n, 2.5, "middle") for x, n in zip(xs, ("W2", "U2", "V2"))]
          + [d.t(8, 108, "M1", 3.4, gros=True), d.t(2, 113, "15 kW", 2.6, cul=GRI), d.t(2, 117, "400 V Δ", 2.6, cul=GRI), d.t(2, 121, "29 A", 2.6, cul=GRI)])
     for x, xk, xst, y in zip(xs, xd, xy, (128, 132, 136)):
         d.lin([(x, 124), (x, y), (xst, y), (xst, 66)]); d.lin([(xk, 66), (xk, y)]); d.nod(xk, y)
@@ -122,7 +123,7 @@ def fig_stea():
 def grafic(titlu, panouri, w=200, hp=44, tmax=None, xlab="timp [s]"):
     PAS = 18
     """panouri = [(eticheta_y, ymax, [(nume, culoare, [(t, y)...], linie)], [gradatii_y])]"""
-    d = Desen(w, 20 + (hp + PAS) * len(panouri), titlu)
+    d = Desen(w, 16 + (hp + PAS) * len(panouri) - PAS + 11, titlu)
     x0, x1 = 22, w - 6
     for k, (ety, ymax, serii, grad) in enumerate(panouri):
         y1 = 16 + (hp + PAS) * k + hp
@@ -142,7 +143,7 @@ def grafic(titlu, panouri, w=200, hp=44, tmax=None, xlab="timp [s]"):
             d.lin([(sx(t), sy(max(0, min(ymax, v)))) for t, v in pct], cul, 0.7, "Aparate", linie)
             d.lin([(xl, y0 - 3.2), (xl + 6, y0 - 3.2)], cul, 0.9, "Aparate", linie); d.txt(xl + 7.5, y0 - 2.2, nume, 2.7)
             xl += 12 + 1.55 * len(nume)
-    d.txt((x0 + x1) / 2, d.h - 1.2, xlab, 2.8, "middle", cul=GRI)
+    d.txt((x0 + x1) / 2, d.h - 1.6, xlab, 2.8, "middle", cul=GRI)
     return d
 
 
@@ -229,10 +230,10 @@ def fig_aar():
         d.ap(k, d.pol(x, 52, "contactor") + [d.t(x + 4, 59.5, k, 3.4, gros=True), d.t(x + 4, 63.5, et, 2.6, cul=GRI)])
         mono(d, x, 64, 86)
     d.lin([(40, 86), (160, 86)], N, 1.2)
-    d.txt(162, 87, "bara consumatorilor", 2.7, cul=GRI)
+    d.txt(162, 85, "bara", 2.7, cul=GRI); d.txt(162, 89.5, "consumatorilor", 2.7, cul=GRI)
     # interblocarea
     d.lin([(xr, 69.5), (xg, 69.5)], RO, 0.45, "Aparate", "1.6,1.1")
-    d.txt(100, 76, "interblocare electrică și mecanică: K1 și K2 niciodată împreună", 2.7, "middle", cul=RO, gros=True)
+    d.txt(100, 75, "interblocare electrică și mecanică:", 2.7, "middle", cul=RO, gros=True); d.txt(100, 79.5, "K1 și K2 niciodată închise împreună", 2.7, "middle", cul=RO, gros=True)
     for x, n in ((62, "consumatori"), (100, "consumatori"), (138, "consumatori")):
         mono(d, x, 86, 100); d.s["Aparate"].append(Desen.p("M%d,100 l-2.2,-4.4 l4.4,0 z" % x, fond=N))
         d.txt(x, 105, n, 2.6, "middle", cul=GRI)
@@ -275,8 +276,8 @@ def fig_baterie():
     d.lin([(30, 28), (30, 38)])
     d.lin([(14, 38), (192, 38)], N, 1.2); d.txt(170, 35.5, "bara tabloului", 2.7, cul=GRI)
     d.lin([(14, 38), (14, 52)]); d.s["Aparate"].append(Desen.p("M14,52 l-2.2,-4.4 l4.4,0 z", fond=N)); d.txt(8, 57, "receptoare", 2.6, cul=GRI)
-    d.ap("regulator", [d.dr(52, 8, 44, 20, rx=1.5, fond="#eef3fb"), d.t(74, 16, "Regulator", 3.4, "middle", True), d.t(74, 20.5, "de factor de putere", 2.7, "middle"), d.t(74, 25, "măsoară U și I, comandă treptele", 2.4, "middle", cul=GRI)])
-    d.lin([(33.2, 25), (44, 25), (44, 18), (52, 18)], A1, 0.35, "Aparate", "1.2,1")
+    d.ap("regulator", [d.dr(46, 8, 56, 20, rx=1.5, fond="#eef3fb"), d.t(74, 16, "Regulator", 3.4, "middle", True), d.t(74, 20.5, "de factor de putere", 2.7, "middle"), d.t(74, 25, "măsoară U și I, comandă treptele", 2.4, "middle", cul=GRI)])
+    d.lin([(33.2, 25), (41, 25), (41, 18), (46, 18)], A1, 0.35, "Aparate", "1.2,1")
     for k, x in enumerate((70, 100, 130)):
         d.nod(x, 38); d.lin([(x, 38), (x, 44)])
         d.ap("F%d" % (k + 1), [d.dr(x - 1.6, 44, 3.2, 8), d.p("M%d,44 l0,8" % x), d.t(x + 3.5, 49.5, "F%d" % (k + 1), 3, gros=True)])
@@ -319,28 +320,29 @@ def fig_convertizor():
     d = Desen(214, 86, "Structura convertizorului de frecvență și bucla de reglare a presiunii")
     d.txt(4, 30, "L1 L2 L3", 2.8, gros=True); d.txt(4, 34, "3×400 V, 50 Hz", 2.5, cul=GRI)
     d.lin([(28, 28), (40, 28)]); bare3(d, 34, 28)
-    bl = [(40, "Redresor", "c.a. → c.c."), (82, "Circuit intermediar", "condensator, ≈ 540 V c.c."), (124, "Invertor", "c.c. → c.a.; U1 și f1 variabile")]
+    bl = [(40, ("Redresor",), ("c.a. → c.c.",)), (82, ("Circuit", "intermediar"), ("condensator, ≈ 540 V c.c.",)), (124, ("Invertor",), ("c.c. → c.a.,", "U1 și f1 variabile"))]
     for x, t1, t2 in bl:
-        d.ap(t1.replace(" ", "_"), [d.dr(x, 18, 36, 20, rx=1.5, fond="#eef3fb"), d.t(x + 18, 26.5, t1, 3, "middle", True), d.t(x + 18, 31.5, t2, 2.2, "middle", cul=GRI)])
+        d.ap("_".join(t1), [d.dr(x, 15, 36, 26, rx=1.5, fond="#eef3fb")] + [d.t(x + 18, (25 if len(t1) == 1 else 22.5) + 4.2 * j, t, 3, "middle", True) for j, t in enumerate(t1)]
+             + [d.t(x + 18, (32.5 if len(t2) == 1 else 31) + 3.6 * j + (2 if len(t1) == 2 else 0), t, 2.2, "middle", cul=GRI) for j, t in enumerate(t2)])
     d.lin([(76, 28), (82, 28)]); d.lin([(118, 28), (124, 28)]); d.lin([(160, 28), (178, 28)]); bare3(d, 170, 28)
     d.ap("M1", [d.cerc(186, 28, 8), d.t(186, 27.5, "M", 4.2, "middle", True), d.t(186, 32, "3~", 3, "middle")])
     d.lin([(194, 28), (204, 28)], N, 0.5, "Conductoare", "1.5,1"); d.txt(206, 19, "ventilator", 2.7, "end", cul=GRI)
-    d.s["Aparate"].append(Desen.dr(38, 12, 124, 30, cul=GRI, gr=0.35, fond="none", rx=2).replace("/>", ' stroke-dasharray="2,1.4"/>'))
-    d.txt(100, 10, "convertizor de frecvență", 3, "middle", True, GRI)
+    d.s["Aparate"].append(Desen.dr(38, 11, 124, 34, cul=GRI, gr=0.35, fond="none", rx=2).replace("/>", ' stroke-dasharray="2,1.4"/>'))
+    d.txt(100, 8.5, "convertizor de frecvență", 3, "middle", True, GRI)
     d.ap("regulator", [d.dr(100, 54, 36, 16, rx=1.5, fond="#fff7ec", cul=A2), d.t(118, 61, "Regulator PI", 3, "middle", True), d.t(118, 65.5, "compară și corectează", 2.3, "middle", cul=GRI)])
     d.ap("B1", [d.cerc(186, 62, 5, cul=A2, fond="#fff7ec"), d.t(186, 63.2, "p", 3.4, "middle", True), d.t(186, 72, "B1 traductor de presiune", 2.6, "middle", cul=A2)])
     d.lin([(186, 36), (186, 57)], GRI, 0.4, "Conductoare", "1.5,1"); d.txt(188, 47, "tubulatură", 2.5, cul=GRI)
     d.lin([(181, 62), (136, 62)], A2, 0.5); d.s["Aparate"].append(Desen.p("M136,62 l3.4,-1.8 l0,3.6 z", cul=A2, fond=A2)); d.txt(159, 60.5, "presiunea măsurată", 2.5, "middle", cul=A2)
     d.lin([(62, 62), (100, 62)], A1, 0.5); d.s["Aparate"].append(Desen.p("M100,62 l-3.4,-1.8 l0,3.6 z", cul=A1, fond=A1)); d.txt(62, 60.5, "presiunea prescrisă", 2.5, cul=A1)
-    d.lin([(118, 54), (118, 42)], RO, 0.5); d.s["Aparate"].append(Desen.p("M118,42 l-1.8,3.4 l3.6,0 z", cul=RO, fond=RO)); d.txt(120, 50, "frecvența comandată", 2.5, cul=RO)
+    d.lin([(118, 54), (118, 45)], RO, 0.5); d.s["Aparate"].append(Desen.p("M118,45 l-1.8,3.4 l3.6,0 z", cul=RO, fond=RO)); d.txt(120, 52, "frecvența comandată", 2.5, cul=RO)
     d.txt(107, 81, "Presiune prea mică → regulatorul mărește frecvența → turația crește → presiunea crește. Și invers.", 2.8, "middle", cul=GRI)
     return d
 
 
 # ===================================================================== releul de timp si schema de comanda
 def fig_releu_timp():
-    d = Desen(200, 62, "Diagrama de funcționare a releului de timp pentru stea-triunghi")
-    x0, xa, xb, xc, x1 = 62, 70, 128, 140, 190
+    d = Desen(200, 66, "Diagrama de funcționare a releului de timp pentru stea-triunghi")
+    x0, xa, xb, xc, x1 = 72, 80, 136, 150, 196
     for k, (et, sub, seg, cul) in enumerate((("Tensiunea de comandă A1–A2", "", [(xa, x1)], N), ("Contactul 17–18", "comandă contactorul de stea KY", [(xa, xb)], A1),
                                               ("Contactul 17–28", "comandă contactorul de triunghi KD", [(xc, x1)], A2))):
         y = 10 + 14 * k
@@ -350,17 +352,18 @@ def fig_releu_timp():
             d.s["Aparate"].append(Desen.dr(a, y, b - a, 5, cul=cul, gr=0.3, fond=cul))
     for x in (xa, xb, xc):
         d.lin([(x, 8), (x, 53)], GRI, 0.3, "Aparate", "1.2,1")
-    for a, b, t in ((xa, xb, "t1 = timpul de mers în stea, reglabil"), (xb, xc, "t2")):
+    for a, b, t in ((xa, xb, "t1 = timpul de mers în stea"), (xb, xc, "t2")):
         d.lin([(a, 51), (b, 51)], N, 0.4, "Aparate")
         d.s["Aparate"].append(Desen.p("M%.1f,51 l2.6,-1.3 l0,2.6 z M%.1f,51 l-2.6,-1.3 l0,2.6 z" % (a, b), fond=N))
         d.txt((a + b) / 2, 48, t, 2.8, "middle", True)
-    d.txt(134, 57, "t2 = pauza de comutare, fixă: 50 ms", 2.8, "middle", True, RO)
-    d.txt(100, 61, "Desenul nu este la scară: t1 durează secunde, t2 numai 0,05 s.", 2.6, "middle", cul=GRI)
+    d.txt(xa, 57.5, "t1 este reglabil", 2.8, "start", True)
+    d.txt(x1, 57.5, "t2 = pauza de comutare, fixă: 50 ms", 2.8, "end", True, RO)
+    d.txt(100, 63.5, "Desenul nu este la scară: t1 durează secunde, t2 numai 0,05 s.", 2.6, "middle", cul=GRI)
     return d
 
 
 def fig_comanda():
-    d = Desen(200, 134, "Schema de comandă a pornirii stea-triunghi cu releu de timp")
+    d = Desen(212, 134, "Schema de comandă a pornirii stea-triunghi cu releu de timp")
 
     def no(x, y, nume, et, borne=None, st=True, dx=5):
         b = [d.p("M%.2f,%.2f L%.2f,%.2f M%.2f,%.2f L%.2f,%.2f M%.2f,%.2f L%.2f,%.2f" % (x, y, x, y + 3, x, y + 9, x - 3.2, y + 3.4, x, y + 9, x, y + 12))]

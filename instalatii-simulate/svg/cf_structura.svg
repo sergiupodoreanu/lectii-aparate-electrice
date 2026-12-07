@@ -16,29 +16,29 @@
 <path d="M186.00,36.00 L186.00,57.00" fill="none" stroke="#6b7b8c" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5,1"/>
 <path d="M181.00,62.00 L136.00,62.00" fill="none" stroke="#d9822b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M62.00,62.00 L100.00,62.00" fill="none" stroke="#1f6fd1" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M118.00,54.00 L118.00,42.00" fill="none" stroke="#cf3030" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118.00,54.00 L118.00,45.00" fill="none" stroke="#cf3030" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Aparate">
-<g id="Redresor"><rect x="40.00" y="18.00" width="36.00" height="20.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="58.00" y="26.50" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#16202b">Redresor</text><text x="58.00" y="31.50" font-size="2.20" text-anchor="middle" fill="#6b7b8c">c.a. → c.c.</text></g>
-<g id="Circuit_intermediar"><rect x="82.00" y="18.00" width="36.00" height="20.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="100.00" y="26.50" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#16202b">Circuit intermediar</text><text x="100.00" y="31.50" font-size="2.20" text-anchor="middle" fill="#6b7b8c">condensator, ≈ 540 V c.c.</text></g>
-<g id="Invertor"><rect x="124.00" y="18.00" width="36.00" height="20.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="142.00" y="26.50" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#16202b">Invertor</text><text x="142.00" y="31.50" font-size="2.20" text-anchor="middle" fill="#6b7b8c">c.c. → c.a.; U1 și f1 variabile</text></g>
-<g id="M1"><circle cx="186.00" cy="28.00" r="8.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><text x="186.00" y="27.50" font-size="4.20" text-anchor="middle" font-weight="bold" fill="#16202b">M</text><text x="186.00" y="32.00" font-size="3.00" text-anchor="middle" fill="#16202b">3~</text></g>
-<rect x="38.00" y="12.00" width="124.00" height="30.00" rx="2.00" fill="none" stroke="#6b7b8c" stroke-width="0.35" stroke-dasharray="2,1.4"/>
-<g id="regulator"><rect x="100.00" y="54.00" width="36.00" height="16.00" rx="1.50" fill="#fff7ec" stroke="#d9822b" stroke-width="0.50"/><text x="118.00" y="61.00" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#16202b">Regulator PI</text><text x="118.00" y="65.50" font-size="2.30" text-anchor="middle" fill="#6b7b8c">compară și corectează</text></g>
-<g id="B1"><circle cx="186.00" cy="62.00" r="5.00" fill="#fff7ec" stroke="#d9822b" stroke-width="0.50"/><text x="186.00" y="63.20" font-size="3.40" text-anchor="middle" font-weight="bold" fill="#16202b">p</text><text x="186.00" y="72.00" font-size="2.60" text-anchor="middle" fill="#d9822b">B1 traductor de presiune</text></g>
+<g id="Redresor"><rect x="40.00" y="15.00" width="36.00" height="26.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="58.00" y="25.00" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">Redresor</text><text x="58.00" y="32.50" font-size="2.70" text-anchor="middle" fill="#6b7b8c">c.a. → c.c.</text></g>
+<g id="Circuit_intermediar"><rect x="82.00" y="15.00" width="36.00" height="26.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="100.00" y="22.50" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">Circuit</text><text x="100.00" y="26.70" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">intermediar</text><text x="100.00" y="34.50" font-size="2.70" text-anchor="middle" fill="#6b7b8c">condensator, ≈ 540 V c.c.</text></g>
+<g id="Invertor"><rect x="124.00" y="15.00" width="36.00" height="26.00" rx="1.50" fill="#eef3fb" stroke="#16202b" stroke-width="0.50"/><text x="142.00" y="25.00" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">Invertor</text><text x="142.00" y="31.00" font-size="2.70" text-anchor="middle" fill="#6b7b8c">c.c. → c.a.,</text><text x="142.00" y="34.60" font-size="2.70" text-anchor="middle" fill="#6b7b8c">U1 și f1 variabile</text></g>
+<g id="M1"><circle cx="186.00" cy="28.00" r="8.00" fill="#ffffff" stroke="#16202b" stroke-width="0.50"/><text x="186.00" y="27.50" font-size="4.83" text-anchor="middle" font-weight="bold" fill="#16202b">M</text><text x="186.00" y="32.00" font-size="3.45" text-anchor="middle" fill="#16202b">3~</text></g>
+<rect x="38.00" y="11.00" width="124.00" height="34.00" rx="2.00" fill="none" stroke="#6b7b8c" stroke-width="0.35" stroke-dasharray="2,1.4"/>
+<g id="regulator"><rect x="100.00" y="54.00" width="36.00" height="16.00" rx="1.50" fill="#fff7ec" stroke="#d9822b" stroke-width="0.50"/><text x="118.00" y="61.00" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#16202b">Regulator PI</text><text x="118.00" y="65.50" font-size="2.70" text-anchor="middle" fill="#6b7b8c">compară și corectează</text></g>
+<g id="B1"><circle cx="186.00" cy="62.00" r="5.00" fill="#fff7ec" stroke="#d9822b" stroke-width="0.50"/><text x="186.00" y="63.20" font-size="3.91" text-anchor="middle" font-weight="bold" fill="#16202b">p</text><text x="186.00" y="72.00" font-size="2.99" text-anchor="middle" fill="#d9822b">B1 traductor de presiune</text></g>
 <path d="M136,62 l3.4,-1.8 l0,3.6 z" fill="#d9822b" stroke="#d9822b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M100,62 l-3.4,-1.8 l0,3.6 z" fill="#1f6fd1" stroke="#1f6fd1" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M118,42 l-1.8,3.4 l3.6,0 z" fill="#cf3030" stroke="#cf3030" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,45 l-1.8,3.4 l3.6,0 z" fill="#cf3030" stroke="#cf3030" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Texte">
-<text x="4.00" y="30.00" font-size="2.80" text-anchor="start" font-weight="bold" fill="#16202b">L1 L2 L3</text>
-<text x="4.00" y="34.00" font-size="2.50" text-anchor="start" fill="#6b7b8c">3×400 V, 50 Hz</text>
-<text x="206.00" y="19.00" font-size="2.70" text-anchor="end" fill="#6b7b8c">ventilator</text>
-<text x="100.00" y="10.00" font-size="3.00" text-anchor="middle" font-weight="bold" fill="#6b7b8c">convertizor de frecvență</text>
-<text x="188.00" y="47.00" font-size="2.50" text-anchor="start" fill="#6b7b8c">tubulatură</text>
-<text x="159.00" y="60.50" font-size="2.50" text-anchor="middle" fill="#d9822b">presiunea măsurată</text>
-<text x="62.00" y="60.50" font-size="2.50" text-anchor="start" fill="#1f6fd1">presiunea prescrisă</text>
-<text x="120.00" y="50.00" font-size="2.50" text-anchor="start" fill="#cf3030">frecvența comandată</text>
-<text x="107.00" y="81.00" font-size="2.80" text-anchor="middle" fill="#6b7b8c">Presiune prea mică → regulatorul mărește frecvența → turația crește → presiunea crește. Și invers.</text>
+<text x="4.00" y="30.00" font-size="3.22" text-anchor="start" font-weight="bold" fill="#16202b">L1 L2 L3</text>
+<text x="4.00" y="34.00" font-size="2.88" text-anchor="start" fill="#6b7b8c">3×400 V, 50 Hz</text>
+<text x="206.00" y="19.00" font-size="3.10" text-anchor="end" fill="#6b7b8c">ventilator</text>
+<text x="100.00" y="8.50" font-size="3.45" text-anchor="middle" font-weight="bold" fill="#6b7b8c">convertizor de frecvență</text>
+<text x="188.00" y="47.00" font-size="2.88" text-anchor="start" fill="#6b7b8c">tubulatură</text>
+<text x="159.00" y="60.50" font-size="2.88" text-anchor="middle" fill="#d9822b">presiunea măsurată</text>
+<text x="62.00" y="60.50" font-size="2.88" text-anchor="start" fill="#1f6fd1">presiunea prescrisă</text>
+<text x="120.00" y="52.00" font-size="2.88" text-anchor="start" fill="#cf3030">frecvența comandată</text>
+<text x="107.00" y="81.00" font-size="3.22" text-anchor="middle" fill="#6b7b8c">Presiune prea mică → regulatorul mărește frecvența → turația crește → presiunea crește. Și invers.</text>
 </g>
 </svg>

@@ -1,33 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 62" width="200mm" height="62mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Diagrama de funcționare a releului de timp pentru stea-triunghi">
-<rect width="200" height="62" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 66" width="200mm" height="66mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Diagrama de funcționare a releului de timp pentru stea-triunghi">
+<rect width="200" height="66" fill="#ffffff"/>
 <g inkscape:groupmode="layer" inkscape:label="Conductoare">
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Aparate">
-<rect x="62.00" y="10.00" width="128.00" height="5.00" rx="0.00" fill="#ffffff" stroke="#6b7b8c" stroke-width="0.30"/>
-<rect x="70.00" y="10.00" width="120.00" height="5.00" rx="0.00" fill="#16202b" stroke="#16202b" stroke-width="0.30"/>
-<rect x="62.00" y="24.00" width="128.00" height="5.00" rx="0.00" fill="#ffffff" stroke="#6b7b8c" stroke-width="0.30"/>
-<rect x="70.00" y="24.00" width="58.00" height="5.00" rx="0.00" fill="#1f6fd1" stroke="#1f6fd1" stroke-width="0.30"/>
-<rect x="62.00" y="38.00" width="128.00" height="5.00" rx="0.00" fill="#ffffff" stroke="#6b7b8c" stroke-width="0.30"/>
-<rect x="140.00" y="38.00" width="50.00" height="5.00" rx="0.00" fill="#d9822b" stroke="#d9822b" stroke-width="0.30"/>
-<path d="M70.00,8.00 L70.00,53.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
-<path d="M128.00,8.00 L128.00,53.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
-<path d="M140.00,8.00 L140.00,53.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
-<path d="M70.00,51.00 L128.00,51.00" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M70.0,51 l2.6,-1.3 l0,2.6 z M128.0,51 l-2.6,-1.3 l0,2.6 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M128.00,51.00 L140.00,51.00" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M128.0,51 l2.6,-1.3 l0,2.6 z M140.0,51 l-2.6,-1.3 l0,2.6 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="72.00" y="10.00" width="124.00" height="5.00" rx="0.00" fill="#ffffff" stroke="#6b7b8c" stroke-width="0.30"/>
+<rect x="80.00" y="10.00" width="116.00" height="5.00" rx="0.00" fill="#16202b" stroke="#16202b" stroke-width="0.30"/>
+<rect x="72.00" y="24.00" width="124.00" height="5.00" rx="0.00" fill="#ffffff" stroke="#6b7b8c" stroke-width="0.30"/>
+<rect x="80.00" y="24.00" width="56.00" height="5.00" rx="0.00" fill="#1f6fd1" stroke="#1f6fd1" stroke-width="0.30"/>
+<rect x="72.00" y="38.00" width="124.00" height="5.00" rx="0.00" fill="#ffffff" stroke="#6b7b8c" stroke-width="0.30"/>
+<rect x="150.00" y="38.00" width="46.00" height="5.00" rx="0.00" fill="#d9822b" stroke="#d9822b" stroke-width="0.30"/>
+<path d="M80.00,8.00 L80.00,53.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<path d="M136.00,8.00 L136.00,53.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<path d="M150.00,8.00 L150.00,53.00" fill="none" stroke="#6b7b8c" stroke-width="0.30" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2,1"/>
+<path d="M80.00,51.00 L136.00,51.00" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80.0,51 l2.6,-1.3 l0,2.6 z M136.0,51 l-2.6,-1.3 l0,2.6 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136.00,51.00 L150.00,51.00" fill="none" stroke="#16202b" stroke-width="0.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136.0,51 l2.6,-1.3 l0,2.6 z M150.0,51 l-2.6,-1.3 l0,2.6 z" fill="#16202b" stroke="#16202b" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Texte">
-<text x="59.00" y="13.20" font-size="3.00" text-anchor="end" font-weight="bold" fill="#16202b">Tensiunea de comandă A1–A2</text>
-<text x="59.00" y="17.00" font-size="2.40" text-anchor="end" fill="#6b7b8c"></text>
-<text x="59.00" y="27.20" font-size="3.00" text-anchor="end" font-weight="bold" fill="#16202b">Contactul 17–18</text>
-<text x="59.00" y="31.00" font-size="2.40" text-anchor="end" fill="#6b7b8c">comandă contactorul de stea KY</text>
-<text x="59.00" y="41.20" font-size="3.00" text-anchor="end" font-weight="bold" fill="#16202b">Contactul 17–28</text>
-<text x="59.00" y="45.00" font-size="2.40" text-anchor="end" fill="#6b7b8c">comandă contactorul de triunghi KD</text>
-<text x="99.00" y="48.00" font-size="2.80" text-anchor="middle" font-weight="bold" fill="#16202b">t1 = timpul de mers în stea, reglabil</text>
-<text x="134.00" y="48.00" font-size="2.80" text-anchor="middle" font-weight="bold" fill="#16202b">t2</text>
-<text x="134.00" y="57.00" font-size="2.80" text-anchor="middle" font-weight="bold" fill="#cf3030">t2 = pauza de comutare, fixă: 50 ms</text>
-<text x="100.00" y="61.00" font-size="2.60" text-anchor="middle" fill="#6b7b8c">Desenul nu este la scară: t1 durează secunde, t2 numai 0,05 s.</text>
+<text x="69.00" y="13.20" font-size="3.45" text-anchor="end" font-weight="bold" fill="#16202b">Tensiunea de comandă A1–A2</text>
+<text x="69.00" y="17.00" font-size="2.76" text-anchor="end" fill="#6b7b8c"></text>
+<text x="69.00" y="27.20" font-size="3.45" text-anchor="end" font-weight="bold" fill="#16202b">Contactul 17–18</text>
+<text x="69.00" y="31.00" font-size="2.76" text-anchor="end" fill="#6b7b8c">comandă contactorul de stea KY</text>
+<text x="69.00" y="41.20" font-size="3.45" text-anchor="end" font-weight="bold" fill="#16202b">Contactul 17–28</text>
+<text x="69.00" y="45.00" font-size="2.76" text-anchor="end" fill="#6b7b8c">comandă contactorul de triunghi KD</text>
+<text x="108.00" y="48.00" font-size="3.22" text-anchor="middle" font-weight="bold" fill="#16202b">t1 = timpul de mers în stea</text>
+<text x="143.00" y="48.00" font-size="3.22" text-anchor="middle" font-weight="bold" fill="#16202b">t2</text>
+<text x="80.00" y="57.50" font-size="3.22" text-anchor="start" font-weight="bold" fill="#16202b">t1 este reglabil</text>
+<text x="196.00" y="57.50" font-size="3.22" text-anchor="end" font-weight="bold" fill="#cf3030">t2 = pauza de comutare, fixă: 50 ms</text>
+<text x="100.00" y="63.50" font-size="2.99" text-anchor="middle" fill="#6b7b8c">Desenul nu este la scară: t1 durează secunde, t2 numai 0,05 s.</text>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 144" width="200mm" height="144mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Curentul și turația la pornire">
-<rect width="200" height="144" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 200 133" width="200mm" height="133mm" font-family="DejaVu Sans, Arial, sans-serif" role="img" aria-label="Curentul și turația la pornire">
+<rect width="200" height="133" fill="#ffffff"/>
 <g inkscape:groupmode="layer" inkscape:label="Conductoare">
 <path d="M22.00,60.00 L194.00,60.00" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22.00,54.20 L194.00,54.20" fill="none" stroke="#d5dde6" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
@@ -35,31 +35,31 @@
 <path d="M66.55,74.80 L72.55,74.80" fill="none" stroke="#cf3030" stroke-width="0.90" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.2,1.4"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Texte">
-<text x="20.50" y="61.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">0</text>
-<text x="20.50" y="55.20" font-size="2.60" text-anchor="end" fill="#6b7b8c">29</text>
-<text x="20.50" y="47.40" font-size="2.60" text-anchor="end" fill="#6b7b8c">68</text>
-<text x="20.50" y="40.80" font-size="2.60" text-anchor="end" fill="#6b7b8c">101</text>
-<text x="20.50" y="20.40" font-size="2.60" text-anchor="end" fill="#6b7b8c">203</text>
-<text x="22.00" y="64.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">0</text>
-<text x="65.00" y="64.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">4</text>
-<text x="108.00" y="64.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">8</text>
-<text x="151.00" y="64.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">12</text>
-<text x="194.00" y="64.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">16</text>
-<text x="22.00" y="8.60" font-size="2.90" text-anchor="start" font-weight="bold" fill="#16202b">Curent [A]</text>
-<text x="29.50" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">pornire stea-triunghi</text>
-<text x="74.05" y="13.80" font-size="2.70" text-anchor="start" fill="#16202b">pornire directă</text>
-<text x="20.50" y="123.00" font-size="2.60" text-anchor="end" fill="#6b7b8c">0</text>
-<text x="20.50" y="108.33" font-size="2.60" text-anchor="end" fill="#6b7b8c">500</text>
-<text x="20.50" y="93.67" font-size="2.60" text-anchor="end" fill="#6b7b8c">1000</text>
-<text x="20.50" y="80.61" font-size="2.60" text-anchor="end" fill="#6b7b8c">1445</text>
-<text x="22.00" y="126.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">0</text>
-<text x="65.00" y="126.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">4</text>
-<text x="108.00" y="126.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">8</text>
-<text x="151.00" y="126.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">12</text>
-<text x="194.00" y="126.60" font-size="2.60" text-anchor="middle" fill="#6b7b8c">16</text>
-<text x="22.00" y="70.60" font-size="2.90" text-anchor="start" font-weight="bold" fill="#16202b">Turație [rot/min]</text>
-<text x="29.50" y="75.80" font-size="2.70" text-anchor="start" fill="#16202b">pornire stea-triunghi</text>
-<text x="74.05" y="75.80" font-size="2.70" text-anchor="start" fill="#16202b">pornire directă</text>
-<text x="108.00" y="142.80" font-size="2.80" text-anchor="middle" fill="#6b7b8c">timp [s]</text>
+<text x="20.50" y="61.00" font-size="2.99" text-anchor="end" fill="#6b7b8c">0</text>
+<text x="20.50" y="55.20" font-size="2.99" text-anchor="end" fill="#6b7b8c">29</text>
+<text x="20.50" y="47.40" font-size="2.99" text-anchor="end" fill="#6b7b8c">68</text>
+<text x="20.50" y="40.80" font-size="2.99" text-anchor="end" fill="#6b7b8c">101</text>
+<text x="20.50" y="20.40" font-size="2.99" text-anchor="end" fill="#6b7b8c">203</text>
+<text x="22.00" y="64.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">0</text>
+<text x="65.00" y="64.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">4</text>
+<text x="108.00" y="64.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">8</text>
+<text x="151.00" y="64.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">12</text>
+<text x="194.00" y="64.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">16</text>
+<text x="22.00" y="8.60" font-size="3.33" text-anchor="start" font-weight="bold" fill="#16202b">Curent [A]</text>
+<text x="29.50" y="13.80" font-size="3.10" text-anchor="start" fill="#16202b">pornire stea-triunghi</text>
+<text x="74.05" y="13.80" font-size="3.10" text-anchor="start" fill="#16202b">pornire directă</text>
+<text x="20.50" y="123.00" font-size="2.99" text-anchor="end" fill="#6b7b8c">0</text>
+<text x="20.50" y="108.33" font-size="2.99" text-anchor="end" fill="#6b7b8c">500</text>
+<text x="20.50" y="93.67" font-size="2.99" text-anchor="end" fill="#6b7b8c">1000</text>
+<text x="20.50" y="80.61" font-size="2.99" text-anchor="end" fill="#6b7b8c">1445</text>
+<text x="22.00" y="126.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">0</text>
+<text x="65.00" y="126.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">4</text>
+<text x="108.00" y="126.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">8</text>
+<text x="151.00" y="126.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">12</text>
+<text x="194.00" y="126.60" font-size="2.99" text-anchor="middle" fill="#6b7b8c">16</text>
+<text x="22.00" y="70.60" font-size="3.33" text-anchor="start" font-weight="bold" fill="#16202b">Turație [rot/min]</text>
+<text x="29.50" y="75.80" font-size="3.10" text-anchor="start" fill="#16202b">pornire stea-triunghi</text>
+<text x="74.05" y="75.80" font-size="3.10" text-anchor="start" fill="#16202b">pornire directă</text>
+<text x="108.00" y="131.40" font-size="3.22" text-anchor="middle" fill="#6b7b8c">timp [s]</text>
 </g>
 </svg>
